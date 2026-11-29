@@ -7,6 +7,7 @@ from typing import Any
 
 from src.core.context import ProjectContext
 from src.core.logging_config import configure_logging
+from src.core.secrets import load_secrets
 from src.core.settings import (
     config_resource,
     load_environment,
@@ -44,6 +45,12 @@ def bootstrap(
 
     if os.getenv("DATABRICKS_RUNTIME_VERSION"):
         environment = "databricks"
+
+    # 3. Carrega configurações e credenciais.
+    load_secrets(
+        environment=environment,
+        enable_storage=enable_storage,
+    )
 
     settings = load_settings(environment)
 
