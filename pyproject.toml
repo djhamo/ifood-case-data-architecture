@@ -27,15 +27,19 @@ indent-style = "space"
 testpaths = ["tests"]
 pythonpath = ["."]
 addopts = "-v --strict-markers"
-
 markers = [
-    "unit: Unit tests",
-    "integration: Integration tests",
+    "unit: isolated unit tests",
+    "integration: Spark and Delta Lake integration tests",
 ]
 
 [tool.coverage.run]
 source = ["src"]
-omit = ["*/__init__.py"]
+branch = true
+omit = [
+    "*/__init__.py",
+]
 
 [tool.coverage.report]
 show_missing = true
+skip_covered = false
+precision = 2
