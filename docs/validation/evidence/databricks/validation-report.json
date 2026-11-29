@@ -1,0 +1,94 @@
+{
+    "project": "Desafio iFood - Data Architecture",
+    "environment": "Databricks",
+    "run_id": "bfa6248002dd4a6e823457916afc38b0",
+    "started_at": "2026-11-29T21:11:37.466931+00:00",
+    "finished_at": "2026-11-29T21:18:12.695974+00:00",
+    "duration_seconds": 395.229,
+    "runtime": {
+        "python_version": "3.12.3",
+        "spark_version": "4.2.0",
+        "databricks_runtime": "client.6.6"
+    },
+    "catalog": "ifood_case",
+    "validation_table": "ifood_case.monitoring.environment_test_bfa6248002dd4a6e823457916afc38b0",
+    "total_validations": 8,
+    "approved": 8,
+    "failed": 0,
+    "pending": 0,
+    "status": "APROVADO",
+    "validations": [
+        {
+            "run_id": "bfa6248002dd4a6e823457916afc38b0",
+            "validation_id": "DBX-001",
+            "description": "Disponibilidade do ambiente de execução",
+            "status": "APROVADO",
+            "message": "Validação concluída com sucesso.",
+            "started_at": "2026-11-29T21:12:25.204802+00:00",
+            "duration_seconds": 0.825
+        },
+        {
+            "run_id": "bfa6248002dd4a6e823457916afc38b0",
+            "validation_id": "DBX-002",
+            "description": "Reutilização da sessão Spark gerenciada",
+            "status": "APROVADO",
+            "message": "Validação concluída com sucesso.",
+            "started_at": "2026-11-29T21:13:38.443458+00:00",
+            "duration_seconds": 0.304
+        },
+        {
+            "run_id": "bfa6248002dd4a6e823457916afc38b0",
+            "validation_id": "DBX-003",
+            "description": "Validação da estrutura do Unity Catalog",
+            "status": "APROVADO",
+            "message": "Validação concluída com sucesso.",
+            "started_at": "2026-11-29T21:14:08.542084+00:00",
+            "duration_seconds": 1.447
+        },
+        {
+            "run_id": "bfa6248002dd4a6e823457916afc38b0",
+            "validation_id": "DBX-004",
+            "description": "Escrita da tabela Delta",
+            "status": "APROVADO",
+            "message": "Validação concluída com sucesso.",
+            "started_at": "2026-11-29T21:17:07.511031+00:00",
+            "duration_seconds": 3.519
+        },
+        {
+            "run_id": "bfa6248002dd4a6e823457916afc38b0",
+            "validation_id": "DBX-005",
+            "description": "Leitura da tabela Delta",
+            "status": "APROVADO",
+            "message": "Validação concluída com sucesso.",
+            "started_at": "2026-11-29T21:17:11.030830+00:00",
+            "duration_seconds": 1.433
+        },
+        {
+            "run_id": "bfa6248002dd4a6e823457916afc38b0",
+            "validation_id": "DBX-006",
+            "description": "Integridade dos dados persistidos",
+            "status": "APROVADO",
+            "message": "Validação concluída com sucesso.",
+            "started_at": "2026-11-29T21:17:12.464199+00:00",
+            "duration_seconds": 2.91
+        },
+        {
+            "run_id": "bfa6248002dd4a6e823457916afc38b0",
+            "validation_id": "DBX-007",
+            "description": "Histórico transacional do Delta Lake",
+            "status": "APROVADO",
+            "message": "Validação concluída com sucesso.",
+            "started_at": "2026-11-29T21:17:15.374480+00:00",
+            "duration_seconds": 3.237
+        },
+        {
+            "run_id": "bfa6248002dd4a6e823457916afc38b0",
+            "validation_id": "DBX-008",
+            "description": "Remoção dos recursos temporários",
+            "status": "APROVADO",
+            "message": "Validação concluída com sucesso.",
+            "started_at": "2026-11-29T21:17:18.612088+00:00",
+            "duration_seconds": 0.726
+        }
+    ]
+}
