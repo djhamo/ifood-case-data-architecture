@@ -273,3 +273,39 @@ logs/
 
 # IDE
 .idea/
+
+# Local environment
+.venv/
+.env
+.env.*
+!.env.example
+!.env.spark.example
+
+# Hadoop Windows binaries
+lib/hadoop/
+
+# Spark artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+_delta_log/
+
+# Python artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Test reports
+.coverage
+coverage.xml
+htmlcov/
+reports/
+
+# Local datasets
+data/
+*.parquet
+
+# Databricks
+.databricks/
+.databrickscfg

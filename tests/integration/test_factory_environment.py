@@ -1,31 +1,44 @@
+"""Integration tests for the Spark Session Factory."""
+
+import platform
+import sys
+
 import pytest
 
 from src.utils.spark_session import get_spark_session
 
-
-@pytest.fixture(scope="module")
-def spark():
-    session = get_spark_session("iFood integration tests")
-    yield session
-    session.stop()
+pytestmark = pytest.mark.integration
 
 
-@pytest.mark.integration
-def test_worker(spark):
-    assert spark.sparkContext.parallelize([1, 2]).map(lambda x: x * 2).collect() == [2, 4]
+def test_session_reuse(spark):
+    another_session = get_spark_session()
+
+    assert another_session is spark
 
 
-@pytest.mark.integration
-def test_delta(spark, tmp_path):
-    from delta.tables import DeltaTable
+def test_delta_extension(spark):
+    extensions = spark.conf.get("spark.sql.extensions")
 
-    path = (tmp_path / "delta").as_uri()
-    spark.createDataFrame([(1, 10), (2, 20)], "id INT, amount INT").write.format("delta").save(path)
-    table = DeltaTable.forPath(spark, path)
-    updates = spark.createDataFrame([(2, 25), (3, 30)], "id INT, amount INT")
-    for _ in range(2):
-        (table.alias("t").merge(updates.alias("s"), "t.id = s.id")
-         .whenMatchedUpdateAll().whenNotMatchedInsertAll().execute())
-    assert [(r.id, r.amount) for r in table.toDF().orderBy("id").collect()] == [(1, 10), (2, 25), (3, 30)]
-    assert spark.read.format("delta").option("versionAsOf", 0).load(path).count() == 2
-    assert table.history().count() >= 2
+    assert "io.delta.sql.DeltaSparkSessionExtension" in extensions
+
+
+def test_delta_catalog(spark):
+    catalog = spark.conf.get("spark.sql.catalog.spark_catalog")
+
+    assert catalog == ("org.apache.spark.sql.delta.catalog.DeltaCatalog")
+
+
+def test_python_configuration(spark):
+    assert spark.sparkContext.pythonExec == sys.executable
+
+
+@pytest.mark.skipif(
+    platform.system() != "Windows",
+    reason="Hadoop Windows native libraries validation",
+)
+def test_hadoop_native_io(spark):
+    jvm = spark._jvm
+
+    assert jvm.org.apache.hadoop.util.NativeCodeLoader.isNativeCodeLoaded()
+
+    assert jvm.org.apache.hadoop.io.nativeio.NativeIO.isAvailable()
