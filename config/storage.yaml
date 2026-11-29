@@ -1,0 +1,25 @@
+storage:
+  provider: s3
+  bucket: ifood-data-lake
+  region: auto
+
+  connection:
+    timeout_seconds: 10
+    read_timeout_seconds: 60
+    max_attempts: 3
+
+  prefixes:
+    landing: landing
+    staging: staging
+    monitoring: monitoring
+    artifacts: artifacts
+
+  datasets:
+    yellow_taxi:
+      prefix: nyc_tlc/yellow_taxi
+      file_pattern: "yellow_tripdata_{year}-{month}.parquet"
+
+  integrity:
+    algorithm: sha256
+    preserve_original: true
+    version_by_checksum: true
