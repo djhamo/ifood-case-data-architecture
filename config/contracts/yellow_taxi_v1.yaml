@@ -1,0 +1,175 @@
+contract_version: "1.0.0"
+status: draft
+
+dataset:
+  name: yellow_taxi_trips
+  provider: NYC TLC
+  description: Registros de viagens de táxis amarelos.
+  grain: Um registro de viagem disponibilizado pela fonte.
+  format: parquet
+  frequency: monthly
+  currency: USD
+  timezone: America/New_York
+
+source:
+  base_url: https://d37ci6vzurychx.cloudfront.net/trip-data
+  file_pattern: "yellow_tripdata_{year}-{month}.parquet"
+
+  period:
+    start_month: "2023-01"
+    end_month: "2023-05"
+
+  schema_policy:
+    missing_required_columns: fail
+    unexpected_columns: fail
+    incompatible_types: fail
+
+storage:
+  catalog: ifood_case
+  landing_volume: landing.raw_files
+  bronze_table: bronze.yellow_taxi_trips
+  silver_table: silver.yellow_taxi_trips
+  quarantine_table: silver.quarantined_trips
+  gold_table: gold.fact_yellow_taxi_trips
+
+fields:
+  - name: VendorID
+    type: integer
+    required: true
+    nullable: true
+    description: Código do fornecedor do registro.
+
+  - name: tpep_pickup_datetime
+    type: timestamp_ntz
+    required: true
+    nullable: false
+    description: Data e hora local de início da viagem.
+
+  - name: tpep_dropoff_datetime
+    type: timestamp_ntz
+    required: true
+    nullable: false
+    description: Data e hora local de término da viagem.
+
+  - name: passenger_count
+    type: integer
+    required: true
+    nullable: true
+    description: Quantidade de passageiros transportados.
+
+  - name: trip_distance
+    type: double
+    required: true
+    nullable: true
+    description: Distância da viagem em milhas.
+
+  - name: RatecodeID
+    type: integer
+    required: true
+    nullable: true
+    description: Código tarifário.
+
+  - name: store_and_fwd_flag
+    type: string
+    required: true
+    nullable: true
+    description: Indicador de transmissão posterior.
+
+  - name: PULocationID
+    type: integer
+    required: true
+    nullable: true
+    description: Zona de embarque.
+
+  - name: DOLocationID
+    type: integer
+    required: true
+    nullable: true
+    description: Zona de desembarque.
+
+  - name: payment_type
+    type: integer
+    required: true
+    nullable: true
+    description: Modalidade de pagamento.
+
+  - name: fare_amount
+    type: "decimal(18,2)"
+    required: true
+    nullable: true
+    description: Tarifa básica.
+
+  - name: extra
+    type: "decimal(18,2)"
+    required: true
+    nullable: true
+    description: Valores adicionais.
+
+  - name: mta_tax
+    type: "decimal(18,2)"
+    required: true
+    nullable: true
+    description: Tributo MTA.
+
+  - name: tip_amount
+    type: "decimal(18,2)"
+    required: true
+    nullable: true
+    description: Gorjetas registradas.
+
+  - name: tolls_amount
+    type: "decimal(18,2)"
+    required: true
+    nullable: true
+    description: Pedágios cobrados.
+
+  - name: improvement_surcharge
+    type: "decimal(18,2)"
+    required: true
+    nullable: true
+    description: Adicional de melhoria.
+
+  - name: total_amount
+    type: "decimal(18,2)"
+    required: true
+    nullable: true
+    description: Valor total cobrado do passageiro.
+
+  - name: congestion_surcharge
+    type: "decimal(18,2)"
+    required: true
+    nullable: true
+    description: Adicional de congestionamento.
+
+  - name: airport_fee
+    type: "decimal(18,2)"
+    required: true
+    nullable: true
+    description: Taxa aeroportuária.
+
+gold:
+  required_fields:
+    - VendorID
+    - passenger_count
+    - total_amount
+    - tpep_pickup_datetime
+    - tpep_dropoff_datetime
+
+quality:
+  statuses:
+    valid: VALID
+    warning: WARNING
+    rejected: REJECTED
+
+  reject_null_pickup: true
+  reject_null_dropoff: true
+  reject_negative_duration: true
+
+  remove_duplicates: false
+  remove_negative_amounts: false
+  remove_zero_passengers: false
+
+processing:
+  strategy: incremental
+  replacement_key: _source_month
+  schema_evolution: controlled
