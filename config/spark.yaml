@@ -1,0 +1,8 @@
+local:
+  master: local[2]
+  shuffle_partitions: 2
+  delta_resolution: auto
+  hadoop_home: lib/hadoop
+  delta_version: "3.2.1"
+  scala_binary_version: "2.12"
+  antlr_version: "4.9.3"
