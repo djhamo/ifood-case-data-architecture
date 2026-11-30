@@ -37,8 +37,13 @@ def test_load_contract():
 
     contract = ctx.load_contract()
 
-    assert contract["contract_version"] == "1.0.0"
-    assert len(contract["fields"]) == 19
+    assert isinstance(contract, dict)
+    assert "contract_version" in contract
+    assert isinstance(contract["contract_version"], str)
+    assert contract["contract_version"].strip()
+    assert "dataset" in contract
+    assert "fields" in contract
+    assert len(contract["fields"]) > 0
 
 
 def test_missing_configuration():

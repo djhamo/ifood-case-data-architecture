@@ -18,6 +18,8 @@ from pyspark.sql.types import (
     TimestampNTZType,
 )
 
+from src.quality.schema_normalizer import validate_policy
+
 LOGGER = logging.getLogger(__name__)
 
 
@@ -92,6 +94,7 @@ def load_contract(contract_path: str | Path) -> dict[str, Any]:
         contract["contract_version"],
     )
 
+    validate_policy(contract)
     return contract
 
 

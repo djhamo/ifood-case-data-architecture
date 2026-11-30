@@ -5,6 +5,8 @@ import re
 from datetime import UTC, datetime
 from uuid import uuid4
 
+from src.quality.schema_normalizer import review_schema
+
 MONTHS = tuple(f"2023-{month:02d}" for month in range(1, 6))
 FIELDS = (
     "object_key",
@@ -86,41 +88,37 @@ def compare_reports(local: dict, databricks: dict, contract: dict) -> dict:
     right = index_report(databricks, "databricks")
     version = contract["contract_version"]
     version_matches = local["contract_version"] == databricks["contract_version"] == version
-    expected = {field["name"]: field for field in contract["fields"]}
+    accepted_versions = set(contract.get("compatible_profile_versions", [version]))
+    profiles_compatible = all(
+        r["contract_version"] in accepted_versions for r in (local, databricks)
+    )
     comparisons, reviews = [], []
     for month in MONTHS:
         checks = {field: left[month][field] == right[month][field] for field in FIELDS}
         comparisons.append({"source_month": month, "checks": checks})
         for env, item in (("local", left[month]), ("databricks", right[month])):
-            actual = {field["name"]: field for field in item["spark_fields"]}
-            missing = sorted(
-                name for name, field in expected.items() if field["required"] and name not in actual
-            )
-            unexpected = sorted(set(actual) - set(expected))
-            conversions = []
-            for name in sorted(set(actual) & set(expected)):
-                target = expected[name]["type"].replace(" ", "").replace("integer", "int")
-                if actual[name]["type"] != target:
-                    conversions.append(
-                        {"name": name, "source": actual[name]["type"], "target": target}
-                    )
             reviews.append(
                 {
                     "environment": env,
                     "source_month": month,
-                    "missing": missing,
-                    "unexpected": unexpected,
-                    "conversions": conversions,
+                    **review_schema(item["spark_fields"], contract),
                 }
             )
-    equivalent = version_matches and all(all(row["checks"].values()) for row in comparisons)
-    blocked = any(row["missing"] or row["unexpected"] for row in reviews)
+    equivalent = all(all(row["checks"].values()) for row in comparisons)
+    blocked = not profiles_compatible or any(
+        row[k] for row in reviews for k in ("missing", "unexpected", "collisions", "incompatible")
+    )
     conversion_needed = any(row["conversions"] for row in reviews)
     return {
         "run_id": uuid4().hex,
         "generated_at": datetime.now(UTC).isoformat(),
         "contract_version": version,
         "contract_version_matches": version_matches,
+        "profile_versions_compatible": profiles_compatible,
+        "source_contract_versions": {
+            "local": local["contract_version"],
+            "databricks": databricks["contract_version"],
+        },
         "source_runs": {"local": local["run_id"], "databricks": databricks["run_id"]},
         "status": "EQUIVALENTE" if equivalent else "DIVERGENTE",
         "contract_status": "BLOQUEADO"

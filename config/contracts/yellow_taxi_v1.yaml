@@ -1,4 +1,4 @@
-contract_version: "1.0.0"
+contract_version: "1.1.0"
 status: draft
 
 dataset:
@@ -23,6 +23,14 @@ source:
     missing_required_columns: fail
     unexpected_columns: fail
     incompatible_types: fail
+
+# Versões anteriores podem fornecer evidências estruturais brutas.
+compatible_profile_versions: ["1.0.0", "1.1.0"]
+column_aliases:
+  airport_fee: [Airport_fee]
+type_compatibility:
+  integer: [bigint, double]
+  "decimal(18,2)": [double]
 
 storage:
   catalog: ifood_case

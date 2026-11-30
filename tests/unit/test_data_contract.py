@@ -25,7 +25,7 @@ def test_load_contract():
 
     contract = load_contract(CONTRACT_PATH)
 
-    assert contract["contract_version"] == "1.0.0"
+    assert contract["contract_version"] == "1.1.0"
     assert contract["dataset"]["name"] == "yellow_taxi_trips"
 
 

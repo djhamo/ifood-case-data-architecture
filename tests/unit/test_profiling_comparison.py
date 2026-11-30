@@ -61,6 +61,7 @@ def test_incomplete():
 def test_conversion():
     contract = deepcopy(CONTRACT)
     contract["fields"][0]["type"] = "double"
+    contract["type_compatibility"] = {"double": ["int"]}
     result = compare_reports(fixture_report("local"), fixture_report("databricks"), contract)
     assert result["contract_status"] == "REVISAR CONVERSÕES"
 
