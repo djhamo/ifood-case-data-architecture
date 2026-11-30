@@ -29,7 +29,12 @@ def compare_columns(actual: list[str], expected: list[str]) -> dict:
 
 
 def profile_file(
-    path: Path, spark, contract: dict, month: str, *, spark_path: str | None = None
+    path: Path,
+    spark,
+    contract: dict,
+    month: str,
+    *,
+    spark_path: str | None = None,
 ) -> dict:
     """Extrai metadados e compara a interpretação Spark com o destino Silver."""
     import pyarrow.parquet as pq

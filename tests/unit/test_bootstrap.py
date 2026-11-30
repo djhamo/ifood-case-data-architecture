@@ -64,21 +64,30 @@ def test_environment_override(monkeypatch):
 def test_storage_initialization(monkeypatch):
     """Valida a inicialização seletiva do armazenamento."""
 
+    # Garante a execução no ambiente local.
+    monkeypatch.setenv("SPARK_ENV", "local")
+    monkeypatch.delenv("DATABRICKS_RUNTIME_VERSION", raising=False)
+
+    # Configura valores fictícios para o teste unitário.
+    monkeypatch.setenv("STORAGE_PROVIDER", "s3")
+    monkeypatch.setenv("STORAGE_BUCKET", "ifood-test")
+    monkeypatch.setenv("STORAGE_REGION", "auto")
     monkeypatch.setenv(
-        "STORAGE_BUCKET",
-        "ifood-test",
+        "STORAGE_ENDPOINT_URL",
+        "https://test.r2.cloudflarestorage.com",
     )
+    monkeypatch.setenv("AWS_ACCESS_KEY_ID", "test-access-key")
+    monkeypatch.setenv("AWS_SECRET_ACCESS_KEY", "test-secret-key")
 
     with patch("src.storage.storage_factory.get_storage_client") as factory:
-        ctx = bootstrap(
-            enable_storage=True,
-        )
+        ctx = bootstrap(enable_storage=True)
+
+        factory.assert_called_once()
 
         assert ctx.storage is factory.return_value
         assert ctx.bucket == "ifood-test"
         assert ctx.spark is None
-
-        factory.assert_called_once()
+        assert ctx.environment == "local"
 
 
 def test_spark_initialization():
