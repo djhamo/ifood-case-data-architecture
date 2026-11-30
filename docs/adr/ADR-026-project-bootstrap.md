@@ -1,39 +1,61 @@
-# ADR-026 — Project Bootstrap e empacotamento
+# ADR-026 — Inicialização centralizada e empacotamento do projeto
 
 ## Status
 
-Proposto — homologação pendente.
+Proposto. Homologação funcional pendente.
 
 ## Contexto
 
-Imports src e recursos YAML dependem do diretório de trabalho.
+Os notebooks do projeto apresentavam dependência da localização física do repositório, exigindo manipulação do sys.path, identificação manual de diretórios e repetição das configurações de ambiente.
+
+Essa abordagem aumentava a complexidade da execução híbrida entre Windows e Databricks.
 
 ## Decisão
 
-Instalar pacote via setuptools, preservar namespace src, distribuir config YAML via importlib.resources e centralizar ProjectContext, logs e inicialização seletiva das factories.
+Transformar o projeto em um pacote Python instalável e implementar um componente centralizado denominado Project Bootstrap.
+
+O Bootstrap será responsável pela identificação do ambiente, carregamento das configurações, configuração dos logs e inicialização seletiva dos recursos necessários.
+
+Os arquivos YAML serão distribuídos como recursos do pacote Python e acessados por meio de importlib.resources.
+
+A Spark Session Factory e a Storage Factory continuarão responsáveis pela inicialização de seus respectivos recursos.
 
 ## Alternativas consideradas
 
-- sys.path em cada notebook.
-- PYTHONPATH global.
-- apenas busca centralizada de raiz.
+- Manter a inicialização individual dos notebooks.
+- Centralizar apenas a localização da raiz do repositório.
+- Configurar globalmente a variável PYTHONPATH.
+- Empacotar o projeto e implementar um Bootstrap centralizado.
 
-## Justificativa e consequências positivas
+## Justificativa
 
-Imports independentes do diretório e notebooks focados em negócio.
+O empacotamento elimina a dependência do diretório de trabalho para importação dos módulos e acesso aos recursos internos.
 
-## Limitações e consequências negativas
+A centralização da inicialização reduz duplicidades, melhora a manutenção e favorece a portabilidade entre ambientes.
 
-Instalação Databricks pode ser por sessão; caminhos internos da Factory e precedência de configuração ainda precisam de revisão.
+## Consequências positivas
+
+- Redução do código de infraestrutura nos notebooks.
+- Padronização das configurações e dos logs.
+- Inicialização seletiva dos recursos.
+- Maior facilidade para testes automatizados.
+- Possibilidade de distribuição por pacotes Wheel.
+- Melhor integração com processos de CI/CD.
+
+## Limitações
+
+- O pacote precisa estar instalado no ambiente de execução.
+- A instalação no Databricks pode possuir escopo restrito à sessão ou ao notebook.
+- Credenciais e configurações sensíveis permanecem externas ao pacote.
+- O acesso ao Object Storage depende da conectividade e das permissões do ambiente.
+- A instalação do pacote não elimina eventuais dependências de caminhos físicos internas às bibliotecas de processamento.
 
 ## Critérios de aceitação
 
-Testar import fora do repo, recursos no wheel, Spark local e gerenciado, Storage sob demanda e notebooks sem sys.path manual.
-
-## Evidências e homologação
-
-Não há evidência suficiente nesta consolidação para declarar homologação integral.
-
-## Dependências e relações
-
-ADRs 011, 012, 013, 023, 025.
+- Importar os módulos independentemente do diretório de trabalho.
+- Carregar os contratos e configurações YAML sem caminhos absolutos.
+- Inicializar a sessão Spark local por meio da Factory.
+- Reutilizar a sessão gerenciada do Databricks.
+- Inicializar o cliente de armazenamento sob demanda.
+- Aprovar os testes automatizados.
+- Refatorar os notebooks sem manipulação manual do sys.path.
