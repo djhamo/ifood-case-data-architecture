@@ -2,7 +2,7 @@
 
 ## Status
 
-Implementado; execução reportada. Evidências históricas e aceite formal a consolidar.
+Accepted — aceite formal em 03/12/2026 (release v1.0.0).
 
 ## Contexto
 
@@ -36,3 +36,18 @@ Não há evidência suficiente nesta consolidação para declarar homologação 
 ## Dependências e relações
 
 ADRs 022.
+
+
+## Revisão de rastreabilidade — 03/12/2026
+
+Status anterior: Implementado; execução reportada. Evidências históricas e aceite formal a consolidar.
+
+Decisão aceita pelo responsável do projeto, com as ressalvas registradas. Factory centraliza cliente; interface completa e Stubber não demonstrados.
+
+Código: `src/storage/storage_factory.py`
+
+Testes relacionados (não reexecutados): `tests/unit/test_bootstrap.py`
+
+Evidência relacionada: `docs/validation/evidence/ingestion/landing/53d07d0d25c742dc94d75d6ac43c44bc.json`.
+
+O aceite não equivale a homologação integral da implementação nem a prontidão de produção.

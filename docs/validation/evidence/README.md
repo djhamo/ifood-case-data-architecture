@@ -13,3 +13,9 @@ O relatório `contracts/source-profile-14ccf56c91394ed48c08484b6e725283.json` é
 - [Aceite formal](../contract-acceptance.md), [reconciliação](contracts/contract-acceptance-v1.1.0.csv) e [proveniência](contracts/contract-acceptance-sources.json).
 
 Relatórios históricos mantêm seus status originais. Confirmar integração e revisão de informações sensíveis.
+
+## Consolidação RC2
+
+- [Matriz ADR](architecture/adr-traceability.csv) e [aceite](architecture/adr-acceptance.json).
+- [Dependências locais](dependencies/dependencies-local.txt), [pip check](dependencies/pip-check-local.txt).
+- [XML release histórico](ci/release-v1.0.0-pytest.xml) e [XML reprodutibilidade histórico](ci/reproducibility-pytest.xml): 86 testes cada. Preservar os originais; novas execuções em arquivos distintos.

@@ -1,6 +1,8 @@
 # ADR-028 — Normalização controlada do schema
 
-Status: Implementado; execução reportada. Evidências históricas e aceite formal a consolidar.
+## Status
+
+Accepted — aceite formal em 03/12/2026 (release v1.0.0).
 
 ## Contexto
 O relatório e63255c4269e4ebc8fdc7417fa3dbbc1 registrou equivalência estrutural dos cinco arquivos (16.186.386 registros) e variação Airport_fee/airport_fee e tipos numéricos.
@@ -10,3 +12,18 @@ Contrato 1.1.0 com aliases explícitos e tipos candidatos a conversão. Preserva
 
 ## Consequências
 Não habilitar mergeSchema irrestrito. A aprovação estrutural não comprova qualidade dos valores. Manter contrato em draft até homologação.
+
+
+## Revisão de rastreabilidade — 03/12/2026
+
+Status anterior: Implementado; execução reportada. Evidências históricas e aceite formal a consolidar.
+
+Decisão aceita pelo responsável do projeto, com as ressalvas registradas. Normalização e conversão separadas; aceite FIN-002 com ressalvas.
+
+Código: `src/quality/schema_normalizer.py`, `src/quality/type_converter.py`
+
+Testes relacionados (não reexecutados): `tests/unit/test_schema_normalizer.py`, `tests/unit/test_silver_quality.py`
+
+Evidência relacionada: `docs/validation/evidence/contracts/contract-acceptance-v1.1.0.csv`.
+
+O aceite não equivale a homologação integral da implementação nem a prontidão de produção.

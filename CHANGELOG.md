@@ -15,3 +15,10 @@
 - Business Analytics: respostas financeiras e de passageiros; notebook 16 e evidências; 87 testes locais registrados.
 
 O histórico acima descreve entregas, não comprova a publicação de tags anteriores.
+
+## Consolidação RC2 (não publicada)
+
+- Integração documental dos 29 ADRs aceitos; preservação da lacuna ADR-027.
+- Restauração byte a byte do relatório R2 divergente; manifesto original preservado.
+- Fixação das duas dependências diretas e gatilho CI para release/**.
+- FIN-010 registrado; validação final e publicação pendentes.

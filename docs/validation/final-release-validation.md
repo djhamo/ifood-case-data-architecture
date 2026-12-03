@@ -12,3 +12,7 @@ Não foram executados Ruff, Pytest, CI ou consultas remotas nesta geração. O c
 ## Aceite contratual
 
 Aceite formal registrado em 03/12/2026. Alteração YAML limitada ao status; equivalência dos demais campos verificada por leitura YAML. Testes pós-aceite e CI ainda não executados nesta geração.
+
+## Consolidação RC2
+
+Snapshot main (3): XMLs históricos de 87, 86 e 86 testes, sem falhas, erros ou ignorados. O teste tests.integration.test_business_metrics::test_business_metrics está no snapshot, mas ausente dos dois XMLs recentes; causa local não confirmada. FIN-010 aberto. O pacote restaura o JSON R2 original, com 8/8 hashes no conjunto virtual após aplicação. Nenhum XML histórico foi alterado. CI e testes pós-patch pendentes.

@@ -2,7 +2,7 @@
 
 ## Status
 
-Aceito como estratégia — implementação/homologação conforme evidências.
+Accepted — aceite formal em 03/12/2026 (release v1.0.0).
 
 ## Contexto
 
@@ -36,3 +36,18 @@ Validação Databricks relatada: 8/8 testes aprovados; não implica paridade com
 ## Dependências e relações
 
 ADRs 001.
+
+
+## Revisão de rastreabilidade — 03/12/2026
+
+Status anterior: Aceito como estratégia — implementação/homologação conforme evidências.
+
+Decisão aceita pelo responsável do projeto, com as ressalvas registradas. Sessão gerenciada e local previstas; runtime distinto.
+
+Código: `src/utils/spark_session.py`
+
+Testes relacionados (não reexecutados): `tests/integration/test_factory_environment.py`
+
+Evidência relacionada: `docs/validation/evidence/databricks/validation-report.json`.
+
+O aceite não equivale a homologação integral da implementação nem a prontidão de produção.

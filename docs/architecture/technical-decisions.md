@@ -14,3 +14,7 @@
 | Exportação agregada | Auditoria sem coletar dados brutos | Não prova identidade de snapshot |
 
 Alternativas não implementadas: streaming, DW dimensional completo, orquestrador externo e materialização de indicadores. Ver [ADRs](../adr/README.md).
+
+## Aceite arquitetural
+
+29 decisões aceitas em 03/12/2026. Ver [parecer individual](../validation/adr-acceptance.md). Limitações de concorrência, governança, benchmark e snapshot permanecem.

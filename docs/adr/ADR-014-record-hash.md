@@ -2,7 +2,7 @@
 
 ## Status
 
-Aceito como estratégia — implementação/homologação conforme evidências.
+Accepted — aceite formal em 03/12/2026 (release v1.0.0).
 
 ## Contexto
 
@@ -36,3 +36,18 @@ Não há evidência suficiente nesta consolidação para declarar homologação 
 ## Dependências e relações
 
 ADRs 013.
+
+
+## Revisão de rastreabilidade — 03/12/2026
+
+Status anterior: Aceito como estratégia — implementação/homologação conforme evidências.
+
+Decisão aceita pelo responsável do projeto, com as ressalvas registradas. sha2 sobre conteúdo; teste Bronze cobre tipos, não estabilidade do hash de registro; manifesto hash de arquivo não prova hash de linha.
+
+Código: `src/pipelines/bronze.py`
+
+Testes relacionados (não reexecutados): `tests/unit/test_bronze.py`
+
+Evidência relacionada: `docs/validation/evidence/ingestion/ingestion_manifest.csv`.
+
+O aceite não equivale a homologação integral da implementação nem a prontidão de produção.

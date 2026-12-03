@@ -2,7 +2,7 @@
 
 ## Status
 
-Aceito como estratégia — implementação/homologação conforme evidências.
+Accepted — aceite formal em 03/12/2026 (release v1.0.0).
 
 ## Contexto
 
@@ -36,3 +36,18 @@ Não há evidência suficiente nesta consolidação para declarar homologação 
 ## Dependências e relações
 
 ADRs 001, 003.
+
+
+## Revisão de rastreabilidade — 03/12/2026
+
+Status anterior: Aceito como estratégia — implementação/homologação conforme evidências.
+
+Decisão aceita pelo responsável do projeto, com as ressalvas registradas. Reconciliação 16.186.386 = 16.185.591 + 795.
+
+Código: `src/pipelines/bronze.py`, `src/pipelines/silver.py`, `src/pipelines/gold.py`
+
+Testes relacionados (não reexecutados): `tests/integration/test_gold_analytics.py`
+
+Evidência relacionada: `analysis/results/eda/quality.csv`.
+
+O aceite não equivale a homologação integral da implementação nem a prontidão de produção.

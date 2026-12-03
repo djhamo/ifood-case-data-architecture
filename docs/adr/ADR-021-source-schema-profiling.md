@@ -2,7 +2,7 @@
 
 ## Status
 
-Aceito como estratégia — implementação/homologação conforme evidências.
+Accepted — aceite formal em 03/12/2026 (release v1.0.0).
 
 ## Contexto
 
@@ -37,3 +37,18 @@ Cinco testes unitários relatados; profiling dos arquivos reais ainda pendente.
 ## Dependências e relações
 
 ADRs 011, 013, 019, 022.
+
+
+## Revisão de rastreabilidade — 03/12/2026
+
+Status anterior: Aceito como estratégia — implementação/homologação conforme evidências.
+
+Decisão aceita pelo responsável do projeto, com as ressalvas registradas. Profiles recuperados; nulabilidade estrutural não mede nulos reais.
+
+Código: `src/ingestion/source_profiler.py`, `src/ingestion/profiling_comparison.py`
+
+Testes relacionados (não reexecutados): `tests/unit/test_source_profiler.py`, `tests/unit/test_profiling_comparison.py`
+
+Evidência relacionada: `docs/validation/evidence/profiling/comparison/e63255c4269e4ebc8fdc7417fa3dbbc1.json`.
+
+O aceite não equivale a homologação integral da implementação nem a prontidão de produção.

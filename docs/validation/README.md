@@ -63,3 +63,7 @@ Homologação técnica local confirmada pelo responsável; XML registra 87 teste
 ## Atualização FIN-002 e FIN-003 — 03/12/2026
 
 Contrato v1.1.0 aprovado com ressalvas pelo responsável. [Aceite](contract-acceptance.md) e [validação R2](r2-evidence-validation.md). Integração e testes pós-aceite pendentes.
+
+## Consolidação RC2
+
+[Aceite dos ADRs](adr-acceptance.md), [auditoria atual](../delivery/final-audit.md) e [reprodutibilidade](dependency-reproducibility.md). Contrato aprovado presente no snapshot; CI final pendente.

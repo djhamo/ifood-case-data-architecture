@@ -2,7 +2,7 @@
 
 ## Status
 
-Implementado; execução reportada. Evidências históricas e aceite formal a consolidar.
+Accepted — aceite formal em 03/12/2026 (release v1.0.0).
 
 ## Contexto
 
@@ -37,3 +37,18 @@ Não há evidência suficiente nesta consolidação para declarar homologação 
 ## Dependências e relações
 
 ADRs 007, 022, 023.
+
+
+## Revisão de rastreabilidade — 03/12/2026
+
+Status anterior: Implementado; execução reportada. Evidências históricas e aceite formal a consolidar.
+
+Decisão aceita pelo responsável do projeto, com as ressalvas registradas. Chave POSIX e SHA-256; testes de version_id não cobrem todos os casos de chave inválida.
+
+Código: `src/storage/object_keys.py`
+
+Testes relacionados (não reexecutados): `tests/unit/test_ingestion_manifest.py`
+
+Evidência relacionada: `docs/validation/evidence/ingestion/ingestion_manifest.csv`.
+
+O aceite não equivale a homologação integral da implementação nem a prontidão de produção.
