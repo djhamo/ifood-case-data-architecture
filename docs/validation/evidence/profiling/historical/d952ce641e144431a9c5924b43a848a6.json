@@ -1,0 +1,34 @@
+{
+  "run_id": "d952ce641e144431a9c5924b43a848a6",
+  "generated_at": "2026-11-29T23:14:11.258553+00:00",
+  "environment": "local",
+  "spark_version": "3.5.3",
+  "contract_version": "1.0.0",
+  "status": "INCOMPLETO",
+  "files_profiled": 0,
+  "total_records": 0,
+  "files": [],
+  "schema_comparison": [],
+  "errors": [
+    {
+      "source_month": "2023-01",
+      "message": "ValueError"
+    },
+    {
+      "source_month": "2023-02",
+      "message": "ValueError"
+    },
+    {
+      "source_month": "2023-03",
+      "message": "ValueError"
+    },
+    {
+      "source_month": "2023-04",
+      "message": "ValueError"
+    },
+    {
+      "source_month": "2023-05",
+      "message": "ValueError"
+    }
+  ]
+}
