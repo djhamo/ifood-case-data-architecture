@@ -1,6 +1,6 @@
 # ADR-029 — Análise exploratória integrada
 
-**Status:** Implementado e executado; aceite formal a confirmar.
+**Status:** proposta de registro retrospectivo; sujeita à aprovação e conferência da numeração no repositório atual.
 
 ## Contexto
 A Gold homologada precisa suportar exploração reproduzível sem duplicação integral dos dados nem alterações nas regras de qualidade.
