@@ -36,7 +36,10 @@ def export_databricks(spark, destination: Path, catalog: str = "ifood_case") -> 
         raise ValueError("Catálogo inválido.")
     destination.mkdir(parents=True, exist_ok=True)
     for name in (
-        "ingestion_manifest", "pipeline_runs", "gold_pipeline_runs", "data_quality_results"
+        "ingestion_manifest",
+        "pipeline_runs",
+        "gold_pipeline_runs",
+        "data_quality_results",
     ):
         table = f"{catalog}.monitoring.{name}"
         if not spark.catalog.tableExists(table):
