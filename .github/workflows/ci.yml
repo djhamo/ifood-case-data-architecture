@@ -75,10 +75,10 @@ jobs:
           python -c "import pyspark; print(pyspark.__version__)"
 
       - name: Ruff lint
-        run: python -m ruff check src tests
+        run: python -m ruff check src tests scripts
 
       - name: Ruff format validation
-        run: python -m ruff format --check src tests
+        run: python -m ruff format --check src tests scripts
 
       - name: Run unit tests
         run: |

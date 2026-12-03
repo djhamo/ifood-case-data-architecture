@@ -50,3 +50,16 @@
 
 - [Procedimento](business-analytics.md)
 - [Validação dos resultados](business-results-validation.md)
+
+## Release
+
+Homologação técnica local confirmada pelo responsável; XML registra 87 testes aprovados, sem falhas, erros ou ignorados (03/12/2026, 60,678 s). CI remoto e associação ao commit final ainda a confirmar.
+
+- [Validação final](final-release-validation.md)
+- [Aceite do contrato](contract-acceptance.md)
+- [Recuperação de evidências](operational-evidence.md)
+- [Dependências](dependency-reproducibility.md)
+
+## Atualização FIN-002 e FIN-003 — 03/12/2026
+
+Contrato v1.1.0 aprovado com ressalvas pelo responsável. [Aceite](contract-acceptance.md) e [validação R2](r2-evidence-validation.md). Integração e testes pós-aceite pendentes.

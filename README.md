@@ -1,6 +1,6 @@
 # Desafio iFood — Data Architecture
 
-Lakehouse de viagens NYC TLC Yellow Taxi, janeiro a maio de 2023. Objetivo: disponibilizar dados confiáveis para consumo SQL e PySpark e responder às perguntas financeiras e de passageiros do desafio. EDA executada; Business Analytics ainda pendente.
+Lakehouse de viagens NYC TLC Yellow Taxi, janeiro a maio de 2023. Objetivo: disponibilizar dados confiáveis para consumo SQL e PySpark e responder às perguntas financeiras e de passageiros do desafio. EDA e Business Analytics executadas e documentadas. Release 1.0.0 em preparação.
 
 ## Arquitetura
 
@@ -11,7 +11,7 @@ flowchart LR
  C --> D[Manifesto]
  D --> E[Bronze Delta]
  E --> F[Silver Delta]
- E --> Q[Quarantine]
+ F --> Q[Quarantine]
  F --> G[Gold fato e views]
  G --> H[EDA e SQL]
 ```
@@ -70,13 +70,27 @@ python -m pytest tests/integration
 
 ## Resultados
 
-[Relatório EDA](analysis/exploratory/eda-report.md): 16.186.386 registros Bronze, 795 rejeitados, 16.185.591 Gold e 16.185.487 no período analítico. Evidências agregadas e checksums estão versionados. [Business Analytics](analysis/business/business-report.md): média mensal da frota US$ 90.114.287,78; média ponderada por viagem US$ 27,84. Maio: 4.636.014 passageiros contabilizados; 24 médias horárias no relatório. Resultados exportados validados; homologação técnica pendente.
+[Relatório EDA](analysis/exploratory/eda-report.md): 16.186.386 registros Bronze, 795 rejeitados, 16.185.591 Gold e 16.185.487 no período analítico. Evidências agregadas e checksums estão versionados. [Business Analytics](analysis/business/business-report.md): média mensal da frota US$ 90.114.287,78; média ponderada por viagem US$ 27,84. Maio: 4.636.014 passageiros contabilizados; 24 médias horárias no relatório. Resultados exportados validados. Homologação técnica local confirmada pelo responsável; XML registra 87 testes aprovados, sem falhas, erros ou ignorados (03/12/2026, 60,678 s). CI remoto e associação ao commit final ainda a confirmar.
 
 ## Limitações e versionamento
 
 Sem transação entre tabelas ou snapshot fixado da EDA; quantis aproximados; dados de origem sujeitos a inconsistências. Dependências parcialmente fixadas. Tags Git representam marcos do projeto, independentes da versão do pacote Python. Não mover tags existentes. Dados brutos e tabelas Delta não integram o Git.
 
+## Entrega e arquitetura
+
+- [Arquitetura definitiva](docs/architecture/README.md)
+- [Resumo executivo](docs/delivery/executive-summary.md)
+- [Rastreabilidade](docs/delivery/requirements-traceability.md)
+- [Auditoria final](docs/delivery/final-audit.md)
+- [Checklist de release](docs/delivery/release-checklist.md)
+- [Histórico de mudanças](CHANGELOG.md)
+- [Incidentes](docs/incidents/README.md)
+
 ## Referências
 
 - [NYC TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
 - [Dicionário Yellow Taxi](https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_yellow.pdf)
+
+## Homologação contratual
+
+Data Contract v1.1.0 aprovado com ressalvas em 03/12/2026 para janeiro a maio de 2023. Consulte o [parecer e aceite](docs/validation/contract-acceptance.md). A validação pós-alteração e o CI final permanecem pendentes.

@@ -40,3 +40,7 @@ ADR-027 reservado, sem decisão registrada.
 ## Evolução
 
 ADR-022 altera a localização lógica da Landing prevista nos ADRs 005 e 006, sem migrar automaticamente as tabelas Delta. ADR-026 complementa as factories existentes. ADR-013 permanece sujeito à revisão após ADR-021. Novas decisões devem preservar o histórico e indicar substituições explicitamente.
+
+## Revisão para release
+
+A implementação e as evidências não substituem o aceite formal. Registrar responsável, data e ressalvas no checklist da release. ADR-027 permanece sem decisão registrada.

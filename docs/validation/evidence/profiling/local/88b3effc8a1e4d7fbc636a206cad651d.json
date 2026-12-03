@@ -1,0 +1,2204 @@
+{
+  "run_id": "88b3effc8a1e4d7fbc636a206cad651d",
+  "generated_at": "2026-11-29T23:25:49.714454+00:00",
+  "environment": "local",
+  "spark_version": "3.5.3",
+  "contract_version": "1.0.0",
+  "status": "REVISÃO NECESSÁRIA",
+  "files_profiled": 5,
+  "total_records": 16186386,
+  "files": [
+    {
+      "source_month": "2023-01",
+      "source_file": "yellow_tripdata_2023-01.parquet",
+      "file_size_bytes": 47673370,
+      "sha256": "32df6f67578fa86c484a6b5ef23a5281992ff085521082340b0f9e5889e9a572",
+      "record_count": 3066766,
+      "row_group_count": 1,
+      "parquet_fields": [
+        {
+          "name": "VendorID",
+          "path": "VendorID",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "path": "tpep_pickup_datetime",
+          "physical_type": "INT64",
+          "logical_type": "Timestamp(isAdjustedToUTC=false, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false)",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "path": "tpep_dropoff_datetime",
+          "physical_type": "INT64",
+          "logical_type": "Timestamp(isAdjustedToUTC=false, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false)",
+          "max_definition_level": 1
+        },
+        {
+          "name": "passenger_count",
+          "path": "passenger_count",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "trip_distance",
+          "path": "trip_distance",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "RatecodeID",
+          "path": "RatecodeID",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "path": "store_and_fwd_flag",
+          "physical_type": "BYTE_ARRAY",
+          "logical_type": "String",
+          "max_definition_level": 1
+        },
+        {
+          "name": "PULocationID",
+          "path": "PULocationID",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "DOLocationID",
+          "path": "DOLocationID",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "payment_type",
+          "path": "payment_type",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "fare_amount",
+          "path": "fare_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "extra",
+          "path": "extra",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "mta_tax",
+          "path": "mta_tax",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tip_amount",
+          "path": "tip_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tolls_amount",
+          "path": "tolls_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "improvement_surcharge",
+          "path": "improvement_surcharge",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "total_amount",
+          "path": "total_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "congestion_surcharge",
+          "path": "congestion_surcharge",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "airport_fee",
+          "path": "airport_fee",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        }
+      ],
+      "arrow_fields": [
+        {
+          "name": "VendorID",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "type": "timestamp[us]",
+          "nullable": true
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "type": "timestamp[us]",
+          "nullable": true
+        },
+        {
+          "name": "passenger_count",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "trip_distance",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "RatecodeID",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "PULocationID",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "DOLocationID",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "payment_type",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "fare_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "extra",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "mta_tax",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tip_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tolls_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "improvement_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "total_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "congestion_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "airport_fee",
+          "type": "double",
+          "nullable": true
+        }
+      ],
+      "spark_fields": [
+        {
+          "name": "VendorID",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "type": "timestamp_ntz",
+          "nullable": true
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "type": "timestamp_ntz",
+          "nullable": true
+        },
+        {
+          "name": "passenger_count",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "trip_distance",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "RatecodeID",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "PULocationID",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "DOLocationID",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "payment_type",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "fare_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "extra",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "mta_tax",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tip_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tolls_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "improvement_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "total_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "congestion_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "airport_fee",
+          "type": "double",
+          "nullable": true
+        }
+      ],
+      "column_differences": {
+        "missing": [],
+        "unexpected": [],
+        "order_matches": true
+      },
+      "required_missing": [],
+      "target_type_differences": [
+        {
+          "name": "VendorID",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "passenger_count",
+          "source_type": "double",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "RatecodeID",
+          "source_type": "double",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "PULocationID",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "DOLocationID",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "payment_type",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "fare_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "extra",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "mta_tax",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "tip_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "tolls_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "total_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "airport_fee",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        }
+      ],
+      "spark_column_differences": {
+        "missing": [],
+        "unexpected": [],
+        "order_matches": true
+      },
+      "object_key": "landing/nyc_tlc/yellow_taxi/year=2023/month=01/sha256=32df6f67578fa86c484a6b5ef23a5281992ff085521082340b0f9e5889e9a572/yellow_tripdata_2023-01.parquet",
+      "source_uri": "s3://ifood-data-lake/landing/nyc_tlc/yellow_taxi/year=2023/month=01/sha256=32df6f67578fa86c484a6b5ef23a5281992ff085521082340b0f9e5889e9a572/yellow_tripdata_2023-01.parquet"
+    },
+    {
+      "source_month": "2023-02",
+      "source_file": "yellow_tripdata_2023-02.parquet",
+      "file_size_bytes": 47748012,
+      "sha256": "4809e6aaac64f05a62d16a25d55713be1537ad64fc261e895eaf2d2120fe750a",
+      "record_count": 2913955,
+      "row_group_count": 1,
+      "parquet_fields": [
+        {
+          "name": "VendorID",
+          "path": "VendorID",
+          "physical_type": "INT32",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "path": "tpep_pickup_datetime",
+          "physical_type": "INT64",
+          "logical_type": "Timestamp(isAdjustedToUTC=false, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false)",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "path": "tpep_dropoff_datetime",
+          "physical_type": "INT64",
+          "logical_type": "Timestamp(isAdjustedToUTC=false, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false)",
+          "max_definition_level": 1
+        },
+        {
+          "name": "passenger_count",
+          "path": "passenger_count",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "trip_distance",
+          "path": "trip_distance",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "RatecodeID",
+          "path": "RatecodeID",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "path": "store_and_fwd_flag",
+          "physical_type": "BYTE_ARRAY",
+          "logical_type": "String",
+          "max_definition_level": 1
+        },
+        {
+          "name": "PULocationID",
+          "path": "PULocationID",
+          "physical_type": "INT32",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "DOLocationID",
+          "path": "DOLocationID",
+          "physical_type": "INT32",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "payment_type",
+          "path": "payment_type",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "fare_amount",
+          "path": "fare_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "extra",
+          "path": "extra",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "mta_tax",
+          "path": "mta_tax",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tip_amount",
+          "path": "tip_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tolls_amount",
+          "path": "tolls_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "improvement_surcharge",
+          "path": "improvement_surcharge",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "total_amount",
+          "path": "total_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "congestion_surcharge",
+          "path": "congestion_surcharge",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "Airport_fee",
+          "path": "Airport_fee",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        }
+      ],
+      "arrow_fields": [
+        {
+          "name": "VendorID",
+          "type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "type": "timestamp[us]",
+          "nullable": true
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "type": "timestamp[us]",
+          "nullable": true
+        },
+        {
+          "name": "passenger_count",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "trip_distance",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "RatecodeID",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "type": "large_string",
+          "nullable": true
+        },
+        {
+          "name": "PULocationID",
+          "type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "DOLocationID",
+          "type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "payment_type",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "fare_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "extra",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "mta_tax",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tip_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tolls_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "improvement_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "total_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "congestion_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Airport_fee",
+          "type": "double",
+          "nullable": true
+        }
+      ],
+      "spark_fields": [
+        {
+          "name": "VendorID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "type": "timestamp_ntz",
+          "nullable": true
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "type": "timestamp_ntz",
+          "nullable": true
+        },
+        {
+          "name": "passenger_count",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "trip_distance",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "RatecodeID",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "PULocationID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "DOLocationID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "payment_type",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "fare_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "extra",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "mta_tax",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tip_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tolls_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "improvement_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "total_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "congestion_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Airport_fee",
+          "type": "double",
+          "nullable": true
+        }
+      ],
+      "column_differences": {
+        "missing": [
+          "airport_fee"
+        ],
+        "unexpected": [
+          "Airport_fee"
+        ],
+        "order_matches": false
+      },
+      "required_missing": [
+        "airport_fee"
+      ],
+      "target_type_differences": [
+        {
+          "name": "passenger_count",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "RatecodeID",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "payment_type",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "fare_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "extra",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "mta_tax",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "tip_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "tolls_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "total_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        }
+      ],
+      "spark_column_differences": {
+        "missing": [
+          "airport_fee"
+        ],
+        "unexpected": [
+          "Airport_fee"
+        ],
+        "order_matches": false
+      },
+      "object_key": "landing/nyc_tlc/yellow_taxi/year=2023/month=02/sha256=4809e6aaac64f05a62d16a25d55713be1537ad64fc261e895eaf2d2120fe750a/yellow_tripdata_2023-02.parquet",
+      "source_uri": "s3://ifood-data-lake/landing/nyc_tlc/yellow_taxi/year=2023/month=02/sha256=4809e6aaac64f05a62d16a25d55713be1537ad64fc261e895eaf2d2120fe750a/yellow_tripdata_2023-02.parquet"
+    },
+    {
+      "source_month": "2023-03",
+      "source_file": "yellow_tripdata_2023-03.parquet",
+      "file_size_bytes": 56127762,
+      "sha256": "e7d44943111b007bf0e7084863511886e0db29f862f9a96239383a1f86c6c26e",
+      "record_count": 3403766,
+      "row_group_count": 1,
+      "parquet_fields": [
+        {
+          "name": "VendorID",
+          "path": "VendorID",
+          "physical_type": "INT32",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "path": "tpep_pickup_datetime",
+          "physical_type": "INT64",
+          "logical_type": "Timestamp(isAdjustedToUTC=false, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false)",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "path": "tpep_dropoff_datetime",
+          "physical_type": "INT64",
+          "logical_type": "Timestamp(isAdjustedToUTC=false, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false)",
+          "max_definition_level": 1
+        },
+        {
+          "name": "passenger_count",
+          "path": "passenger_count",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "trip_distance",
+          "path": "trip_distance",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "RatecodeID",
+          "path": "RatecodeID",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "path": "store_and_fwd_flag",
+          "physical_type": "BYTE_ARRAY",
+          "logical_type": "String",
+          "max_definition_level": 1
+        },
+        {
+          "name": "PULocationID",
+          "path": "PULocationID",
+          "physical_type": "INT32",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "DOLocationID",
+          "path": "DOLocationID",
+          "physical_type": "INT32",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "payment_type",
+          "path": "payment_type",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "fare_amount",
+          "path": "fare_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "extra",
+          "path": "extra",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "mta_tax",
+          "path": "mta_tax",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tip_amount",
+          "path": "tip_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tolls_amount",
+          "path": "tolls_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "improvement_surcharge",
+          "path": "improvement_surcharge",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "total_amount",
+          "path": "total_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "congestion_surcharge",
+          "path": "congestion_surcharge",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "Airport_fee",
+          "path": "Airport_fee",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        }
+      ],
+      "arrow_fields": [
+        {
+          "name": "VendorID",
+          "type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "type": "timestamp[us]",
+          "nullable": true
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "type": "timestamp[us]",
+          "nullable": true
+        },
+        {
+          "name": "passenger_count",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "trip_distance",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "RatecodeID",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "type": "large_string",
+          "nullable": true
+        },
+        {
+          "name": "PULocationID",
+          "type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "DOLocationID",
+          "type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "payment_type",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "fare_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "extra",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "mta_tax",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tip_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tolls_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "improvement_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "total_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "congestion_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Airport_fee",
+          "type": "double",
+          "nullable": true
+        }
+      ],
+      "spark_fields": [
+        {
+          "name": "VendorID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "type": "timestamp_ntz",
+          "nullable": true
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "type": "timestamp_ntz",
+          "nullable": true
+        },
+        {
+          "name": "passenger_count",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "trip_distance",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "RatecodeID",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "PULocationID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "DOLocationID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "payment_type",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "fare_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "extra",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "mta_tax",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tip_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tolls_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "improvement_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "total_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "congestion_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Airport_fee",
+          "type": "double",
+          "nullable": true
+        }
+      ],
+      "column_differences": {
+        "missing": [
+          "airport_fee"
+        ],
+        "unexpected": [
+          "Airport_fee"
+        ],
+        "order_matches": false
+      },
+      "required_missing": [
+        "airport_fee"
+      ],
+      "target_type_differences": [
+        {
+          "name": "passenger_count",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "RatecodeID",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "payment_type",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "fare_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "extra",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "mta_tax",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "tip_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "tolls_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "total_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        }
+      ],
+      "spark_column_differences": {
+        "missing": [
+          "airport_fee"
+        ],
+        "unexpected": [
+          "Airport_fee"
+        ],
+        "order_matches": false
+      },
+      "object_key": "landing/nyc_tlc/yellow_taxi/year=2023/month=03/sha256=e7d44943111b007bf0e7084863511886e0db29f862f9a96239383a1f86c6c26e/yellow_tripdata_2023-03.parquet",
+      "source_uri": "s3://ifood-data-lake/landing/nyc_tlc/yellow_taxi/year=2023/month=03/sha256=e7d44943111b007bf0e7084863511886e0db29f862f9a96239383a1f86c6c26e/yellow_tripdata_2023-03.parquet"
+    },
+    {
+      "source_month": "2023-04",
+      "source_file": "yellow_tripdata_2023-04.parquet",
+      "file_size_bytes": 54222699,
+      "sha256": "95c01c53c865e06489179bdecce3a59603697a1557c4d5d183c20ae13a144dc6",
+      "record_count": 3288250,
+      "row_group_count": 1,
+      "parquet_fields": [
+        {
+          "name": "VendorID",
+          "path": "VendorID",
+          "physical_type": "INT32",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "path": "tpep_pickup_datetime",
+          "physical_type": "INT64",
+          "logical_type": "Timestamp(isAdjustedToUTC=false, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false)",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "path": "tpep_dropoff_datetime",
+          "physical_type": "INT64",
+          "logical_type": "Timestamp(isAdjustedToUTC=false, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false)",
+          "max_definition_level": 1
+        },
+        {
+          "name": "passenger_count",
+          "path": "passenger_count",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "trip_distance",
+          "path": "trip_distance",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "RatecodeID",
+          "path": "RatecodeID",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "path": "store_and_fwd_flag",
+          "physical_type": "BYTE_ARRAY",
+          "logical_type": "String",
+          "max_definition_level": 1
+        },
+        {
+          "name": "PULocationID",
+          "path": "PULocationID",
+          "physical_type": "INT32",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "DOLocationID",
+          "path": "DOLocationID",
+          "physical_type": "INT32",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "payment_type",
+          "path": "payment_type",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "fare_amount",
+          "path": "fare_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "extra",
+          "path": "extra",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "mta_tax",
+          "path": "mta_tax",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tip_amount",
+          "path": "tip_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tolls_amount",
+          "path": "tolls_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "improvement_surcharge",
+          "path": "improvement_surcharge",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "total_amount",
+          "path": "total_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "congestion_surcharge",
+          "path": "congestion_surcharge",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "Airport_fee",
+          "path": "Airport_fee",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        }
+      ],
+      "arrow_fields": [
+        {
+          "name": "VendorID",
+          "type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "type": "timestamp[us]",
+          "nullable": true
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "type": "timestamp[us]",
+          "nullable": true
+        },
+        {
+          "name": "passenger_count",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "trip_distance",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "RatecodeID",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "type": "large_string",
+          "nullable": true
+        },
+        {
+          "name": "PULocationID",
+          "type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "DOLocationID",
+          "type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "payment_type",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "fare_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "extra",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "mta_tax",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tip_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tolls_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "improvement_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "total_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "congestion_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Airport_fee",
+          "type": "double",
+          "nullable": true
+        }
+      ],
+      "spark_fields": [
+        {
+          "name": "VendorID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "type": "timestamp_ntz",
+          "nullable": true
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "type": "timestamp_ntz",
+          "nullable": true
+        },
+        {
+          "name": "passenger_count",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "trip_distance",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "RatecodeID",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "PULocationID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "DOLocationID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "payment_type",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "fare_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "extra",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "mta_tax",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tip_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tolls_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "improvement_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "total_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "congestion_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Airport_fee",
+          "type": "double",
+          "nullable": true
+        }
+      ],
+      "column_differences": {
+        "missing": [
+          "airport_fee"
+        ],
+        "unexpected": [
+          "Airport_fee"
+        ],
+        "order_matches": false
+      },
+      "required_missing": [
+        "airport_fee"
+      ],
+      "target_type_differences": [
+        {
+          "name": "passenger_count",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "RatecodeID",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "payment_type",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "fare_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "extra",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "mta_tax",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "tip_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "tolls_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "total_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        }
+      ],
+      "spark_column_differences": {
+        "missing": [
+          "airport_fee"
+        ],
+        "unexpected": [
+          "Airport_fee"
+        ],
+        "order_matches": false
+      },
+      "object_key": "landing/nyc_tlc/yellow_taxi/year=2023/month=04/sha256=95c01c53c865e06489179bdecce3a59603697a1557c4d5d183c20ae13a144dc6/yellow_tripdata_2023-04.parquet",
+      "source_uri": "s3://ifood-data-lake/landing/nyc_tlc/yellow_taxi/year=2023/month=04/sha256=95c01c53c865e06489179bdecce3a59603697a1557c4d5d183c20ae13a144dc6/yellow_tripdata_2023-04.parquet"
+    },
+    {
+      "source_month": "2023-05",
+      "source_file": "yellow_tripdata_2023-05.parquet",
+      "file_size_bytes": 58654627,
+      "sha256": "9bd7d1c557bb9d0413619ba296b4828b884852a70bd07f2230b83f080d9a8591",
+      "record_count": 3513649,
+      "row_group_count": 1,
+      "parquet_fields": [
+        {
+          "name": "VendorID",
+          "path": "VendorID",
+          "physical_type": "INT32",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "path": "tpep_pickup_datetime",
+          "physical_type": "INT64",
+          "logical_type": "Timestamp(isAdjustedToUTC=false, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false)",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "path": "tpep_dropoff_datetime",
+          "physical_type": "INT64",
+          "logical_type": "Timestamp(isAdjustedToUTC=false, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false)",
+          "max_definition_level": 1
+        },
+        {
+          "name": "passenger_count",
+          "path": "passenger_count",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "trip_distance",
+          "path": "trip_distance",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "RatecodeID",
+          "path": "RatecodeID",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "path": "store_and_fwd_flag",
+          "physical_type": "BYTE_ARRAY",
+          "logical_type": "String",
+          "max_definition_level": 1
+        },
+        {
+          "name": "PULocationID",
+          "path": "PULocationID",
+          "physical_type": "INT32",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "DOLocationID",
+          "path": "DOLocationID",
+          "physical_type": "INT32",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "payment_type",
+          "path": "payment_type",
+          "physical_type": "INT64",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "fare_amount",
+          "path": "fare_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "extra",
+          "path": "extra",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "mta_tax",
+          "path": "mta_tax",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tip_amount",
+          "path": "tip_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "tolls_amount",
+          "path": "tolls_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "improvement_surcharge",
+          "path": "improvement_surcharge",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "total_amount",
+          "path": "total_amount",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "congestion_surcharge",
+          "path": "congestion_surcharge",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        },
+        {
+          "name": "Airport_fee",
+          "path": "Airport_fee",
+          "physical_type": "DOUBLE",
+          "logical_type": "None",
+          "max_definition_level": 1
+        }
+      ],
+      "arrow_fields": [
+        {
+          "name": "VendorID",
+          "type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "type": "timestamp[us]",
+          "nullable": true
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "type": "timestamp[us]",
+          "nullable": true
+        },
+        {
+          "name": "passenger_count",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "trip_distance",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "RatecodeID",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "type": "large_string",
+          "nullable": true
+        },
+        {
+          "name": "PULocationID",
+          "type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "DOLocationID",
+          "type": "int32",
+          "nullable": true
+        },
+        {
+          "name": "payment_type",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "fare_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "extra",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "mta_tax",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tip_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tolls_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "improvement_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "total_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "congestion_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Airport_fee",
+          "type": "double",
+          "nullable": true
+        }
+      ],
+      "spark_fields": [
+        {
+          "name": "VendorID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "tpep_pickup_datetime",
+          "type": "timestamp_ntz",
+          "nullable": true
+        },
+        {
+          "name": "tpep_dropoff_datetime",
+          "type": "timestamp_ntz",
+          "nullable": true
+        },
+        {
+          "name": "passenger_count",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "trip_distance",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "RatecodeID",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "store_and_fwd_flag",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "PULocationID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "DOLocationID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "payment_type",
+          "type": "bigint",
+          "nullable": true
+        },
+        {
+          "name": "fare_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "extra",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "mta_tax",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tip_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "tolls_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "improvement_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "total_amount",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "congestion_surcharge",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Airport_fee",
+          "type": "double",
+          "nullable": true
+        }
+      ],
+      "column_differences": {
+        "missing": [
+          "airport_fee"
+        ],
+        "unexpected": [
+          "Airport_fee"
+        ],
+        "order_matches": false
+      },
+      "required_missing": [
+        "airport_fee"
+      ],
+      "target_type_differences": [
+        {
+          "name": "passenger_count",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "RatecodeID",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "payment_type",
+          "source_type": "bigint",
+          "target_type": "int",
+          "status": "REVISAR"
+        },
+        {
+          "name": "fare_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "extra",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "mta_tax",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "tip_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "tolls_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "total_amount",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source_type": "double",
+          "target_type": "decimal(18,2)",
+          "status": "REVISAR"
+        }
+      ],
+      "spark_column_differences": {
+        "missing": [
+          "airport_fee"
+        ],
+        "unexpected": [
+          "Airport_fee"
+        ],
+        "order_matches": false
+      },
+      "object_key": "landing/nyc_tlc/yellow_taxi/year=2023/month=05/sha256=9bd7d1c557bb9d0413619ba296b4828b884852a70bd07f2230b83f080d9a8591/yellow_tripdata_2023-05.parquet",
+      "source_uri": "s3://ifood-data-lake/landing/nyc_tlc/yellow_taxi/year=2023/month=05/sha256=9bd7d1c557bb9d0413619ba296b4828b884852a70bd07f2230b83f080d9a8591/yellow_tripdata_2023-05.parquet"
+    }
+  ],
+  "schema_comparison": [
+    {
+      "baseline": "2023-01",
+      "source_month": "2023-01",
+      "arrow_schema_matches": true,
+      "parquet_schema_matches": true,
+      "spark_schema_matches": true
+    },
+    {
+      "baseline": "2023-01",
+      "source_month": "2023-02",
+      "arrow_schema_matches": false,
+      "parquet_schema_matches": false,
+      "spark_schema_matches": false
+    },
+    {
+      "baseline": "2023-01",
+      "source_month": "2023-03",
+      "arrow_schema_matches": false,
+      "parquet_schema_matches": false,
+      "spark_schema_matches": false
+    },
+    {
+      "baseline": "2023-01",
+      "source_month": "2023-04",
+      "arrow_schema_matches": false,
+      "parquet_schema_matches": false,
+      "spark_schema_matches": false
+    },
+    {
+      "baseline": "2023-01",
+      "source_month": "2023-05",
+      "arrow_schema_matches": false,
+      "parquet_schema_matches": false,
+      "spark_schema_matches": false
+    }
+  ],
+  "errors": []
+}

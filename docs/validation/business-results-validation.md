@@ -1,6 +1,6 @@
 # Validação dos resultados — Business Analytics
 
-Status: resultados exportados aprovados nas verificações abaixo; homologação técnica pendente.
+Status: resultados exportados aprovados nas verificações abaixo; Homologação técnica local confirmada pelo responsável; XML registra 87 testes aprovados, sem falhas, erros ou ignorados (03/12/2026, 60,678 s). CI remoto e associação ao commit final ainda a confirmar.
 
 Fontes: `business_1b5fdd062c3a436dabeddb81b7de0eeb.zip` e `eda_results_8bf920016fd241218e0177c15ae8235c_e4b05c1b.zip`. Ambos reabertos e CRC verificado. Evidências Business preservadas byte a byte.
 
@@ -22,7 +22,7 @@ Fontes: `business_1b5fdd062c3a436dabeddb81b7de0eeb.zip` e `eda_results_8bf920016
 A EDA não registra versão Delta comparável; igualdade dos agregados não prova identidade de snapshot. Não houve consulta direta à Gold nem inspeção visual individual dos PNGs.
 
 ## Pendências
-- Ruff, Pytest e regressão; registrar código de saída e tratar INC-018 (limpeza de JAR no Windows).
+- Pytest local comprovado pelo XML; registrar Ruff e CI do candidato final. INC-018 não bloqueante para a suíte registrada; eliminação do aviso não comprovada.
 - Executar SQL independente e comparar CSVs; confirmar cobertura temporal.
 - CI, aceite dos ADRs, merge e tag. Não declarar homologação completa antes dessas evidências.
 

@@ -1,5 +1,5 @@
 contract_version: "1.1.0"
-status: draft
+status: approved
 
 dataset:
   name: yellow_taxi_trips

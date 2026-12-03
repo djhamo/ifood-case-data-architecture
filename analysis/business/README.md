@@ -1,6 +1,6 @@
 # Business Analytics
 
-Notebook 16 executado no Databricks; resultados exportados e reconciliados com a EDA. Homologação técnica completa pendente de confirmação.
+Notebook 16 executado no Databricks; resultados exportados e reconciliados com a EDA. Homologação técnica local confirmada pelo responsável; XML registra 87 testes aprovados, sem falhas, erros ou ignorados (03/12/2026, 60,678 s). CI remoto e associação ao commit final ainda a confirmar.
 
 - [Respostas oficiais e metodologia](business-report.md)
 - [Insights](business-insights.md)

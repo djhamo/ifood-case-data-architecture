@@ -1,0 +1,791 @@
+{
+  "run_id": "e63255c4269e4ebc8fdc7417fa3dbbc1",
+  "generated_at": "2026-11-30T08:21:32.115162+00:00",
+  "contract_version": "1.0.0",
+  "contract_version_matches": true,
+  "source_runs": {
+    "local": "88b3effc8a1e4d7fbc636a206cad651d",
+    "databricks": "0322c988f4954dac84109a5f68779306"
+  },
+  "status": "EQUIVALENTE",
+  "contract_status": "BLOQUEADO",
+  "comparisons": [
+    {
+      "source_month": "2023-01",
+      "checks": {
+        "object_key": true,
+        "sha256": true,
+        "file_size_bytes": true,
+        "record_count": true,
+        "row_group_count": true,
+        "parquet_fields": true,
+        "arrow_fields": true,
+        "spark_fields": true
+      }
+    },
+    {
+      "source_month": "2023-02",
+      "checks": {
+        "object_key": true,
+        "sha256": true,
+        "file_size_bytes": true,
+        "record_count": true,
+        "row_group_count": true,
+        "parquet_fields": true,
+        "arrow_fields": true,
+        "spark_fields": true
+      }
+    },
+    {
+      "source_month": "2023-03",
+      "checks": {
+        "object_key": true,
+        "sha256": true,
+        "file_size_bytes": true,
+        "record_count": true,
+        "row_group_count": true,
+        "parquet_fields": true,
+        "arrow_fields": true,
+        "spark_fields": true
+      }
+    },
+    {
+      "source_month": "2023-04",
+      "checks": {
+        "object_key": true,
+        "sha256": true,
+        "file_size_bytes": true,
+        "record_count": true,
+        "row_group_count": true,
+        "parquet_fields": true,
+        "arrow_fields": true,
+        "spark_fields": true
+      }
+    },
+    {
+      "source_month": "2023-05",
+      "checks": {
+        "object_key": true,
+        "sha256": true,
+        "file_size_bytes": true,
+        "record_count": true,
+        "row_group_count": true,
+        "parquet_fields": true,
+        "arrow_fields": true,
+        "spark_fields": true
+      }
+    }
+  ],
+  "contract_reviews": [
+    {
+      "environment": "local",
+      "source_month": "2023-01",
+      "missing": [],
+      "unexpected": [],
+      "conversions": [
+        {
+          "name": "DOLocationID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "PULocationID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "RatecodeID",
+          "source": "double",
+          "target": "int"
+        },
+        {
+          "name": "VendorID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "airport_fee",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "extra",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "fare_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "mta_tax",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "passenger_count",
+          "source": "double",
+          "target": "int"
+        },
+        {
+          "name": "payment_type",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "tip_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "tolls_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "total_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        }
+      ]
+    },
+    {
+      "environment": "databricks",
+      "source_month": "2023-01",
+      "missing": [],
+      "unexpected": [],
+      "conversions": [
+        {
+          "name": "DOLocationID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "PULocationID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "RatecodeID",
+          "source": "double",
+          "target": "int"
+        },
+        {
+          "name": "VendorID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "airport_fee",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "extra",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "fare_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "mta_tax",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "passenger_count",
+          "source": "double",
+          "target": "int"
+        },
+        {
+          "name": "payment_type",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "tip_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "tolls_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "total_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        }
+      ]
+    },
+    {
+      "environment": "local",
+      "source_month": "2023-02",
+      "missing": [
+        "airport_fee"
+      ],
+      "unexpected": [
+        "Airport_fee"
+      ],
+      "conversions": [
+        {
+          "name": "RatecodeID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "extra",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "fare_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "mta_tax",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "passenger_count",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "payment_type",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "tip_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "tolls_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "total_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        }
+      ]
+    },
+    {
+      "environment": "databricks",
+      "source_month": "2023-02",
+      "missing": [
+        "airport_fee"
+      ],
+      "unexpected": [
+        "Airport_fee"
+      ],
+      "conversions": [
+        {
+          "name": "RatecodeID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "extra",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "fare_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "mta_tax",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "passenger_count",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "payment_type",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "tip_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "tolls_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "total_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        }
+      ]
+    },
+    {
+      "environment": "local",
+      "source_month": "2023-03",
+      "missing": [
+        "airport_fee"
+      ],
+      "unexpected": [
+        "Airport_fee"
+      ],
+      "conversions": [
+        {
+          "name": "RatecodeID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "extra",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "fare_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "mta_tax",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "passenger_count",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "payment_type",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "tip_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "tolls_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "total_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        }
+      ]
+    },
+    {
+      "environment": "databricks",
+      "source_month": "2023-03",
+      "missing": [
+        "airport_fee"
+      ],
+      "unexpected": [
+        "Airport_fee"
+      ],
+      "conversions": [
+        {
+          "name": "RatecodeID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "extra",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "fare_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "mta_tax",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "passenger_count",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "payment_type",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "tip_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "tolls_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "total_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        }
+      ]
+    },
+    {
+      "environment": "local",
+      "source_month": "2023-04",
+      "missing": [
+        "airport_fee"
+      ],
+      "unexpected": [
+        "Airport_fee"
+      ],
+      "conversions": [
+        {
+          "name": "RatecodeID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "extra",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "fare_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "mta_tax",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "passenger_count",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "payment_type",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "tip_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "tolls_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "total_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        }
+      ]
+    },
+    {
+      "environment": "databricks",
+      "source_month": "2023-04",
+      "missing": [
+        "airport_fee"
+      ],
+      "unexpected": [
+        "Airport_fee"
+      ],
+      "conversions": [
+        {
+          "name": "RatecodeID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "extra",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "fare_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "mta_tax",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "passenger_count",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "payment_type",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "tip_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "tolls_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "total_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        }
+      ]
+    },
+    {
+      "environment": "local",
+      "source_month": "2023-05",
+      "missing": [
+        "airport_fee"
+      ],
+      "unexpected": [
+        "Airport_fee"
+      ],
+      "conversions": [
+        {
+          "name": "RatecodeID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "extra",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "fare_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "mta_tax",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "passenger_count",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "payment_type",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "tip_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "tolls_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "total_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        }
+      ]
+    },
+    {
+      "environment": "databricks",
+      "source_month": "2023-05",
+      "missing": [
+        "airport_fee"
+      ],
+      "unexpected": [
+        "Airport_fee"
+      ],
+      "conversions": [
+        {
+          "name": "RatecodeID",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "congestion_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "extra",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "fare_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "improvement_surcharge",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "mta_tax",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "passenger_count",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "payment_type",
+          "source": "bigint",
+          "target": "int"
+        },
+        {
+          "name": "tip_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "tolls_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        },
+        {
+          "name": "total_amount",
+          "source": "double",
+          "target": "decimal(18,2)"
+        }
+      ]
+    }
+  ],
+  "total_records": {
+    "local": 16186386,
+    "databricks": 16186386
+  },
+  "source_keys": {
+    "databricks": "monitoring/profiling/0322c988f4954dac84109a5f68779306.json",
+    "local": "monitoring/profiling/88b3effc8a1e4d7fbc636a206cad651d.json"
+  }
+}
