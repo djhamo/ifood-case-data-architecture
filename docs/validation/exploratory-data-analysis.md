@@ -1,6 +1,6 @@
 # Homologação EDA
 
-Status: implementação proposta, execução pendente.
+Status: execução e análise concluídas; regressão e CI a confirmar. Consulte [evidências](eda-results-validation.md).
 
 1. Executar Ruff check e format, testes unitários e integração.
 2. Executar notebook 15 sem reprocessamentos concorrentes.
