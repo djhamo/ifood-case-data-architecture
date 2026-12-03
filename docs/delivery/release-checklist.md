@@ -31,3 +31,27 @@ Aceite contratual não equivale ao aceite da release.
 - [ ] Revisar credenciais, permissões e evidências antes de publicar.
 - [ ] Aprovar CI do SHA final, PR, merge, tag e release.
 - [ ] Conferir acesso do avaliador.
+
+## Homologação RC2 e FIN-011 — 03/12/2026
+
+Esta atualização complementa os registros históricos, sem substituí-los.
+
+| Achado | Parecer atual |
+|---|---|
+| FIN-001 | Documentação consolidada no snapshot; integração final a confirmar |
+| FIN-002 | Contrato v1.1.0 formalmente aceito com ressalvas |
+| FIN-003 | R2 8/8 no Windows, conforme logs; revisão de credenciais e permissões pendente |
+| FIN-004 | Versão 1.0.0 configurada; publicação pendente |
+| FIN-005 | Guias removidos no snapshot; confirmar Git remoto |
+| FIN-006 | pip check aprovado e pins boto3 1.44.13 e databricks-sdk 0.171.0 confirmados pelo responsável |
+| FIN-007 | CI final pendente |
+| FIN-008 | 29 ADRs formalmente aceitos com ressalvas; integração final a confirmar |
+| FIN-009 | Limitações aceitas e documentadas |
+| FIN-010 | Reconciliação aprovada: 87 testes, 0 falhas, erros ou ignorados; causa histórica não demonstrada |
+| FIN-011 | Correção validada em Git temporário; encerramento condicionado à validação no Windows e CI |
+
+Pytest RC2: 61,244 s; XML original preservado em `docs/validation/evidence/ci/rc2-pytest-20261203_161845.xml`. Ruff lint aprovado e 54 arquivos formatados, conforme logs do responsável.
+
+FIN-011: 16 CSVs e 2 JSONs recuperáveis por CRLF para LF, comprovado pelos hashes. Em cópia RC2, reproduzimos 18 divergências com Git core.autocrlf=true, restauramos os bytes e verificamos 34/34 no diretório, índice e novo worktree. Evidência: `docs/validation/evidence/fin011/snapshot-validation.json`. O teste foi realizado em Linux, em repositório temporário contendo os artefatos verificados, não no Git remoto. Não foram reexecutados pipelines nem alterados manifestos.
+
+Publicação bloqueada até validação local, revisão de credenciais, integração documental e CI aprovado no commit final da main.

@@ -1,0 +1,146 @@
+{
+  "scope": "Cópia RC2, Git temporário Linux, core.autocrlf=true; não é o repositório remoto",
+  "reproduced_crlf": 18,
+  "working_tree": 34,
+  "index": 34,
+  "clean_checkout": 34,
+  "expected": 34,
+  "files": [
+    {
+      "path": "docs/validation/evidence/contracts/contract-validation-v1.1.0.json",
+      "sha256": "8a3a66703fe20fa1ff4eed5758265fa83f01afb8107764c268d17a11bd3bc4b3"
+    },
+    {
+      "path": "docs/validation/evidence/ingestion/landing/4ffb451c75104a94bda97ddaca2eda90.json",
+      "sha256": "7cf6724beb234716f6558d2782c5e0323bfa0d525959d748cca82e109a23fa26"
+    },
+    {
+      "path": "docs/validation/evidence/ingestion/landing/53d07d0d25c742dc94d75d6ac43c44bc.json",
+      "sha256": "4540f240ad38decc751571e5a4fe4851c6cca75d54f22ed5bb03991aebb98be7"
+    },
+    {
+      "path": "docs/validation/evidence/ingestion/landing/a83d60e9009146bd9906fdc609b378cc.json",
+      "sha256": "6fbe2c3bf19eccb4fa69eea7057fdb71bd250eb4be42e9bd943a3c9203b4cf5c"
+    },
+    {
+      "path": "docs/validation/evidence/profiling/comparison/e63255c4269e4ebc8fdc7417fa3dbbc1.json",
+      "sha256": "923e581922e90548f8092c1b01d07f152e89cee4dfb9300efff122ac9cd638d7"
+    },
+    {
+      "path": "docs/validation/evidence/profiling/databricks/0322c988f4954dac84109a5f68779306.json",
+      "sha256": "67f30727be50bcf6f0ef30ea9d18987e4bffd3c671c79c02b3e7e65c2cf7d003"
+    },
+    {
+      "path": "docs/validation/evidence/profiling/historical/d952ce641e144431a9c5924b43a848a6.json",
+      "sha256": "a5826bed9939dde913a77ef18af319f3a2a70ac3571d2bb5ae98471474ba6923"
+    },
+    {
+      "path": "docs/validation/evidence/profiling/local/88b3effc8a1e4d7fbc636a206cad651d.json",
+      "sha256": "badad68a94469a1fa53c84c1e20d8162384dfe4f6c3f73cd774351ced44e7698"
+    },
+    {
+      "path": "analysis/figures/business/may_avg_passengers.png",
+      "sha256": "3f0a3e64052fc80e2e94be67c514f489e491d5c402168bfe2c1433c77bfae288"
+    },
+    {
+      "path": "analysis/figures/business/may_daily_passengers.png",
+      "sha256": "216487d903d91b3445bea21546b980fb846ad83ad8593c0a2ea79f08c8acf531"
+    },
+    {
+      "path": "analysis/figures/business/monthly_revenue.png",
+      "sha256": "09915b4dfbcb3a431665475a71137bcca158d6ede683a8f5abb6c25d999b4a23"
+    },
+    {
+      "path": "analysis/results/business/financial_summary.csv",
+      "sha256": "191459141b9ad888673b38f7843bc2c688790d3b35877b6257e818c54a3152dd"
+    },
+    {
+      "path": "analysis/results/business/may_hourly_passengers.csv",
+      "sha256": "bbe92781b036556a7db7c9d270796cfd9b9e248ed5f26afe4d6bba004768e283"
+    },
+    {
+      "path": "analysis/results/business/metadata.json",
+      "sha256": "4192da31b8b65b46fc560ce61502aee582800d802b920b79bfc0965bc93313ef"
+    },
+    {
+      "path": "analysis/results/business/monthly_revenue.csv",
+      "sha256": "b34cbb8c731ac48800bd60b0859fd73cf6945fdd7a1eb31c8d13ab17419af459"
+    },
+    {
+      "path": "analysis/results/eda/anomalies.csv",
+      "sha256": "64ff1cdafb57d50e8a47138ec85bad7d596eb63197ca807a943280871620a275"
+    },
+    {
+      "path": "analysis/results/eda/correlations.csv",
+      "sha256": "4aafbb09a6d0ab90302241709e2b3ce3bf1d9e47b3d94ee8f73471ec4f3e3583"
+    },
+    {
+      "path": "analysis/results/eda/coverage.csv",
+      "sha256": "576977794c911666316bc4ba86cbb12606571449430e48282fe29f3534f67941"
+    },
+    {
+      "path": "analysis/results/eda/daily.csv",
+      "sha256": "bd6708c0e29612e30555959bdb3bca16304dd5aa3f12ef12fb4d795418fe39fe"
+    },
+    {
+      "path": "analysis/results/eda/descriptive.csv",
+      "sha256": "53aaa3df50c70e633314f989931a051a2be632a24cf403cf6716ab7b5a7eee47"
+    },
+    {
+      "path": "analysis/results/eda/hourly.csv",
+      "sha256": "2f9175c9cfe853c5244f1122d89649eaaae3f0905c5f19e4dbb988fa07f3eba2"
+    },
+    {
+      "path": "analysis/results/eda/metadata.json",
+      "sha256": "70e434148e3df1138481f803217b2ff93981a035e81f44ae6159c149cac0afc6"
+    },
+    {
+      "path": "analysis/results/eda/monthly.csv",
+      "sha256": "01056dce1515d9adcb94e7c698a3f808d82d4c032fba5b9d899a61dda22860c2"
+    },
+    {
+      "path": "analysis/results/eda/outliers.csv",
+      "sha256": "cf75ec45c9f99d508d26d380f0f489bb1ffe6cfa138e7cc4613273c26969db3c"
+    },
+    {
+      "path": "analysis/results/eda/passenger_distribution.csv",
+      "sha256": "549abee7c0f2b96de86ddf5936ab01d4ee901267a39e3e931ad6d2835815fd09"
+    },
+    {
+      "path": "analysis/results/eda/quality.csv",
+      "sha256": "ca2e70e618ca53ce290ad23c44c3df3ddeb26fba3a8d722bb27d0f50e9444b78"
+    },
+    {
+      "path": "analysis/results/eda/quality_flags.csv",
+      "sha256": "0cf6e8b36600d851da5f97833d22b82600983093414618243eabeb7292a88fdb"
+    },
+    {
+      "path": "analysis/results/eda/vendor.csv",
+      "sha256": "f2044441928900a213f36df9441eb43da8de4eb9234a6cd6db95e8c205fb4047"
+    },
+    {
+      "path": "analysis/results/eda/weekday_hour.csv",
+      "sha256": "3d86f09e3b3984d5bce5de948afbbff9b9bff9c2883132b2d8af97330dc68d91"
+    },
+    {
+      "path": "analysis/figures/eda/daily_trips.png",
+      "sha256": "63421aebc2a11590a8dd7e763ae54d8625eac47439e71054cbe2957816a5c4da"
+    },
+    {
+      "path": "analysis/figures/eda/hourly_avg_passengers.png",
+      "sha256": "6d8c2f710624fdb3569e2411d3835f021c2fbaf6cfb037741dece633bbbb3f82"
+    },
+    {
+      "path": "analysis/figures/eda/monthly_total_amount.png",
+      "sha256": "5c5d648844f3e122144dde78a5c976db1a697ac539d3368a6d91728af77f6303"
+    },
+    {
+      "path": "analysis/figures/eda/monthly_trips.png",
+      "sha256": "4545fea07b479b373599baf42fb175562959320c3007241e0b8e1ddf0c0d0a40"
+    },
+    {
+      "path": "analysis/figures/eda/passenger_distribution_count.png",
+      "sha256": "be0fda760e6979566a5af9f2ae42d8dd24e23c438242e0fdc8838376577f3bc9"
+    }
+  ]
+}

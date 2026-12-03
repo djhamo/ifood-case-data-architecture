@@ -1,8 +1,4 @@
-# Preservar os bytes originais das evidências de validação.
+# Preservar os bytes originais das evidências históricas.
 docs/validation/evidence/** -text
-
-# Preservar os resultados originais das análises.
 analysis/results/** -text
-
-# Preservar as figuras exportadas.
 analysis/figures/** binary
