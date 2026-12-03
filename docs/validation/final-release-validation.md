@@ -40,3 +40,25 @@ Pytest RC2: 61,244 s; XML original preservado em `docs/validation/evidence/ci/rc
 FIN-011: 16 CSVs e 2 JSONs recuperáveis por CRLF para LF, comprovado pelos hashes. Em cópia RC2, reproduzimos 18 divergências com Git core.autocrlf=true, restauramos os bytes e verificamos 34/34 no diretório, índice e novo worktree. Evidência: `docs/validation/evidence/fin011/snapshot-validation.json`. O teste foi realizado em Linux, em repositório temporário contendo os artefatos verificados, não no Git remoto. Não foram reexecutados pipelines nem alterados manifestos.
 
 Publicação bloqueada até validação local, revisão de credenciais, integração documental e CI aprovado no commit final da main.
+
+## Parecer de encerramento — 03/12/2026
+
+Esta seção prevalece sobre os estados históricos, que permanecem preservados.
+
+| Achado | Parecer |
+|---|---|
+| FIN-001 | Documentação consolidada neste pacote; integração final pendente |
+| FIN-002 | Aceite formal do contrato v1.1.0 com ressalvas |
+| FIN-003 | Integridade R2 8/8; revisão remota de credenciais e permissões pendente |
+| FIN-004 | Versão 1.0.0 configurada; publicação pendente |
+| FIN-005 | Guias removidos no snapshot; confirmar no Git final |
+| FIN-006 | Homologação local: pip check, pins e 87 testes aprovados |
+| FIN-007 | CI do SHA final pendente |
+| FIN-008 | 29 ADRs aceitos com ressalvas |
+| FIN-009 | Limitações arquiteturais aceitas e documentadas |
+| FIN-010 | Reconciliação encerrada: 87/87; causa histórica não demonstrada |
+| FIN-011 | Encerrado tecnicamente: 102/102 verificações no Windows, commit e1e3d22 publicado conforme logs |
+
+Evidências: XML RC2 original; logs do responsável de 03/12/2026 (Ruff, pip check, versões, 34/34 no diretório, índice e worktree); revisão estática do snapshot em `docs/validation/credential-review.md`. O commit e1e3d22 identifica a correção FIN-011, não o futuro commit documental. Nenhuma aprovação remota presumida.
+
+Publicação condicionada à revisão de histórico e permissões, integração documental, CI do SHA final da release e da main, e confirmação de acesso do avaliador.
