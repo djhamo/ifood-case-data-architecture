@@ -1,0 +1,4 @@
+# Preservar os bytes originais das evidências históricas.
+docs/validation/evidence/** -text
+analysis/results/** -text
+analysis/figures/** binary
