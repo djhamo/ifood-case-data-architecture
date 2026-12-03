@@ -90,3 +90,7 @@ Sem transação entre tabelas ou snapshot fixado da EDA; quantis aproximados; da
 
 - [NYC TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
 - [Dicionário Yellow Taxi](https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_yellow.pdf)
+
+## Homologação contratual
+
+Data Contract v1.1.0 aprovado com ressalvas em 03/12/2026 para janeiro a maio de 2023. Consulte o [parecer e aceite](docs/validation/contract-acceptance.md). A validação pós-alteração e o CI final permanecem pendentes.

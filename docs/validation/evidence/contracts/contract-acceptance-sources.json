@@ -1,0 +1,19 @@
+{
+  "status": "ACEITE_FORMAL_APROVADO_COM_RESSALVAS",
+  "sources": {
+    "release_9e6edec24d32472885ba345a9937456e/data_quality_results.csv": "8ae56b69fd7ed510e45c1d517a5562d4c2b23e4d525652c2f44f9a12a66fe12a",
+    "release_9e6edec24d32472885ba345a9937456e/gold_pipeline_runs.csv": "bc0ab123fa07ed0d379d0352b19958f631db6ad2d8bce5927868d42443369149",
+    "release_9e6edec24d32472885ba345a9937456e/ingestion_manifest.csv": "90333d55750cc4397e395addba8f6739d03d7e1848764aa5617f40a6990f04b8",
+    "release_9e6edec24d32472885ba345a9937456e/pipeline_runs.csv": "83217d9cab7c58a64db51914795e00cb28f6eecd8c3c68eb51a47c4b5506a886",
+    "docs/validation/evidence/contracts/contract-validation-v1.1.0.json": "8a3a66703fe20fa1ff4eed5758265fa83f01afb8107764c268d17a11bd3bc4b3",
+    "config/contracts/yellow_taxi_v1.yaml": "0ac924a644ef6dc062185405333ba89c6a20af958ab8205a551c7f52aeb02aab"
+  },
+  "selection": "latest finished_at per source_month",
+  "type_metrics_all_runs": 190,
+  "type_metrics_latest": 95,
+  "type_violations": 0,
+  "approval_date": "2026-12-03",
+  "approved_contract_sha256": "97be3d83192e1b90f34f278ffa950c5b45da055f0b34b480f0f92c474663824f",
+  "source_contract_status": "draft",
+  "post_acceptance_tests": "PENDENTES"
+}

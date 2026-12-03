@@ -8,3 +8,7 @@ Verificações realizadas na geração do patch: CRC dos ZIPs de evidência, com
 - Total financeiro: US$ 450.571.438,91; passageiros maio: 4.636.014; 24 linhas horárias.
 
 Não foram executados Ruff, Pytest, CI ou consultas remotas nesta geração. O candidato precisa de validação após aplicação. [Checklist](../delivery/release-checklist.md).
+
+## Aceite contratual
+
+Aceite formal registrado em 03/12/2026. Alteração YAML limitada ao status; equivalência dos demais campos verificada por leitura YAML. Testes pós-aceite e CI ainda não executados nesta geração.
