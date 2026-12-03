@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-12-03T17:09:28.857010+00:00",
+  "catalog": "ifood_case",
+  "fact": "ifood_case.gold.fact_yellow_taxi_trips",
+  "delta_version": 12,
+  "period": {
+    "start_month": "2023-01",
+    "end_month": "2023-05"
+  },
+  "target_month": "2023-05-01",
+  "contract_version": "1.1.0"
+}
