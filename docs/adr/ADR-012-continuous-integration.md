@@ -2,7 +2,7 @@
 
 ## Status
 
-Aceito como estratégia — implementação/homologação conforme evidências.
+Accepted — aceite formal em 03/12/2026 (release v1.0.0).
 
 ## Contexto
 
@@ -36,3 +36,18 @@ Não há evidência suficiente nesta consolidação para declarar homologação 
 ## Dependências e relações
 
 ADRs 011.
+
+
+## Revisão de rastreabilidade — 03/12/2026
+
+Status anterior: Aceito como estratégia — implementação/homologação conforme evidências.
+
+Decisão aceita pelo responsável do projeto, com as ressalvas registradas. Workflow e XML histórico; CI do commit final pendente.
+
+Código: `.github/workflows/ci.yml`
+
+Testes relacionados (não reexecutados): `tests/integration/test_delta_environment.py`
+
+Evidência relacionada: `docs/validation/evidence/ci/business-analytics-pytest.xml`.
+
+O aceite não equivale a homologação integral da implementação nem a prontidão de produção.

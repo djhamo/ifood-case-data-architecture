@@ -2,7 +2,7 @@
 
 ## Status
 
-Aceito como estratégia — implementação/homologação conforme evidências.
+Accepted — aceite formal em 03/12/2026 (release v1.0.0).
 
 ## Contexto
 
@@ -36,3 +36,18 @@ Não há evidência suficiente nesta consolidação para declarar homologação 
 ## Dependências e relações
 
 ADRs 005, 021.
+
+
+## Revisão de rastreabilidade — 03/12/2026
+
+Status anterior: Aceito como estratégia — implementação/homologação conforme evidências.
+
+Decisão aceita pelo responsável do projeto, com as ressalvas registradas. Contrato aprovado no pacote FIN-002; integração remota não confirmada.
+
+Código: `src/utils/data_contract.py`
+
+Testes relacionados (não reexecutados): `tests/unit/test_data_contract.py`
+
+Evidência relacionada: `docs/validation/evidence/contracts/contract-acceptance-sources.json`.
+
+O aceite não equivale a homologação integral da implementação nem a prontidão de produção.

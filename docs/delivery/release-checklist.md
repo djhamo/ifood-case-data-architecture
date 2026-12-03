@@ -18,3 +18,16 @@
 Responsável: a preencher. Data de aceite: a preencher. SHA do commit: a preencher. URL CI: a preencher. Ressalvas aceitas: a preencher.
 
 Aceite contratual não equivale ao aceite da release.
+
+## Checklist vigente RC2 (substitui os estados anteriores)
+
+- [x] Aceites formais do contrato e dos 29 ADRs.
+- [x] Preparar correções e validar hashes R2 no conjunto virtual.
+- [ ] Aplicar pacote e conferir diferenças locais.
+- [ ] Remover guias temporários após revisão.
+- [ ] Validar 8/8 hashes R2 no checkout.
+- [ ] Instalar dependências fixadas em venv limpa; pip check, Ruff e Pytest.
+- [ ] Reconciliar FIN-010 e registrar novo XML sem substituir históricos.
+- [ ] Revisar credenciais, permissões e evidências antes de publicar.
+- [ ] Aprovar CI do SHA final, PR, merge, tag e release.
+- [ ] Conferir acesso do avaliador.

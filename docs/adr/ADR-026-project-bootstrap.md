@@ -2,7 +2,7 @@
 
 ## Status
 
-Implementado; execução reportada. Evidências históricas e aceite formal a consolidar.
+Accepted — aceite formal em 03/12/2026 (release v1.0.0).
 
 ## Contexto
 
@@ -59,3 +59,18 @@ A centralização da inicialização reduz duplicidades, melhora a manutenção 
 - Inicializar o cliente de armazenamento sob demanda.
 - Aprovar os testes automatizados.
 - Refatorar os notebooks sem manipulação manual do sys.path.
+
+
+## Revisão de rastreabilidade — 03/12/2026
+
+Status anterior: Implementado; execução reportada. Evidências históricas e aceite formal a consolidar.
+
+Decisão aceita pelo responsável do projeto, com as ressalvas registradas. Bootstrap e pacote; instalação limpa final pendente.
+
+Código: `src/core/bootstrap.py`, `src/core/context.py`
+
+Testes relacionados (não reexecutados): `tests/unit/test_bootstrap.py`, `tests/integration/test_bootstrap_environment.py`
+
+Evidência relacionada: `docs/validation/evidence/ci/business-analytics-pytest.xml`.
+
+O aceite não equivale a homologação integral da implementação nem a prontidão de produção.

@@ -2,7 +2,7 @@
 
 ## Status
 
-Aceito como estratégia — implementação/homologação conforme evidências.
+Accepted — aceite formal em 03/12/2026 (release v1.0.0).
 
 ## Contexto
 
@@ -36,3 +36,18 @@ Não há evidência suficiente nesta consolidação para declarar homologação 
 ## Dependências e relações
 
 ADRs 004, 007.
+
+
+## Revisão de rastreabilidade — 03/12/2026
+
+Status anterior: Aceito como estratégia — implementação/homologação conforme evidências.
+
+Decisão aceita pelo responsável do projeto, com as ressalvas registradas. Competência de origem distinta do evento; substituição isolada não retestada.
+
+Código: `src/quality/validator.py`, `src/pipelines/gold.py`
+
+Testes relacionados (não reexecutados): `tests/integration/test_gold_analytics.py`
+
+Evidência relacionada: `analysis/results/eda/anomalies.csv`.
+
+O aceite não equivale a homologação integral da implementação nem a prontidão de produção.

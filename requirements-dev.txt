@@ -6,7 +6,7 @@ pyspark==3.5.3
 delta-spark==3.2.1
 
 # Databricks integration
-databricks-sdk
+databricks-sdk==0.171.0
 
 # Data analysis
 pandas==2.2.3
