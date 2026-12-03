@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-03T15:07:35.360999+00:00",
+  "catalog": "ifood_case",
+  "period": {
+    "start_month": "2023-01",
+    "end_month": "2023-05"
+  },
+  "versions": [
+    {
+      "_source_month": "2023-03-01",
+      "_batch_id": "6e73946312bc26824fba7f1e37fce0fce191b1d2ef958c46110b20c1d9dc7280",
+      "_gold_run_id": "f20408bd2188458285eba6ed6056f236",
+      "_schema_version": "1.1.0"
+    },
+    {
+      "_source_month": "2023-05-01",
+      "_batch_id": "1eb98f8ec356c0483986c2636be3c19eac0ccda3018a8aaa58f8562dc4831a16",
+      "_gold_run_id": "a832e085e53f41b2b6c5913dd3552b7d",
+      "_schema_version": "1.1.0"
+    },
+    {
+      "_source_month": "2023-01-01",
+      "_batch_id": "9e00f4b89744324942a8c0b24ac3f2053a6a718d62a2de36884ac1a6cf828fb1",
+      "_gold_run_id": "0367e70f7ee44c808578c76e11140bb4",
+      "_schema_version": "1.1.0"
+    },
+    {
+      "_source_month": "2023-02-01",
+      "_batch_id": "681ec90b75e2daa7d0a74ab8da60a80b5f510685d563b593a527a123683e4dca",
+      "_gold_run_id": "8e3495fe986a4afe9bf1077c55d97f73",
+      "_schema_version": "1.1.0"
+    },
+    {
+      "_source_month": "2023-04-01",
+      "_batch_id": "0db3d2744b46c099d3b8aedef422acdcd4e840ac5482d620667407b6347ec9ed",
+      "_gold_run_id": "0b726c5fb3284661a31363a9887eac34",
+      "_schema_version": "1.1.0"
+    }
+  ]
+}
