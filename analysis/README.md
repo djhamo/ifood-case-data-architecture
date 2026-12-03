@@ -10,4 +10,4 @@ EDA executada no Databricks sobre a Gold, com evidências agregadas de janeiro a
 - [Gráficos](figures/eda/)
 - [Validação](../docs/validation/eda-results-validation.md)
 
-Business Analytics pendente. Não confundir competência de origem com mês do evento.
+Business Analytics executada; resultados validados. [Relatório](business/business-report.md) · [Insights](business/business-insights.md) · [Evidências](results/business/) · [Gráficos](figures/business/). Não confundir competência de origem com mês do evento.

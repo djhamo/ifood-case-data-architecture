@@ -55,6 +55,7 @@ Importe o repositório, execute `00_project_setup` na pasta notebooks, configure
 | 10–12 | Bronze, Silver e qualidade |
 | 13–14 | Gold e validação |
 | 15 | EDA e exportação de evidências |
+| 16 | Business Analytics e exportação de resultados |
 
 Informe as chaves reais de relatórios nos notebooks 07–09. Revise as flags de confirmação antes de escrever tabelas. Não execute ingestões concorrentes. Em ambiente novo, gere novas evidências; IDs históricos não são universais.
 
@@ -69,7 +70,7 @@ python -m pytest tests/integration
 
 ## Resultados
 
-[Relatório EDA](analysis/exploratory/eda-report.md): 16.186.386 registros Bronze, 795 rejeitados, 16.185.591 Gold e 16.185.487 no período analítico. Evidências agregadas e checksums estão versionados. A média mensal dos totais é preliminar; a resposta oficial e a análise horária de maio serão consolidadas na Business Analytics.
+[Relatório EDA](analysis/exploratory/eda-report.md): 16.186.386 registros Bronze, 795 rejeitados, 16.185.591 Gold e 16.185.487 no período analítico. Evidências agregadas e checksums estão versionados. [Business Analytics](analysis/business/business-report.md): média mensal da frota US$ 90.114.287,78; média ponderada por viagem US$ 27,84. Maio: 4.636.014 passageiros contabilizados; 24 médias horárias no relatório. Resultados exportados validados; homologação técnica pendente.
 
 ## Limitações e versionamento
 

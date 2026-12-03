@@ -45,3 +45,8 @@
 
 - [Documentação da homologação](databricks-environment.md)
 - [Relatório de execução](evidence/databricks/validation-report.json)
+
+## Business Analytics
+
+- [Procedimento](business-analytics.md)
+- [Validação dos resultados](business-results-validation.md)

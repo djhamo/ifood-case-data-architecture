@@ -33,6 +33,7 @@ Consolidação das decisões discutidas no projeto. Status arquitetural não equ
 
 | 028 | [Normalização de schema](ADR-028-schema-normalization.md) | Implementado; aceite formal a confirmar |
 | 029 | [EDA integrada](ADR-029-exploratory-data-analysis.md) | Executado; aceite formal a confirmar |
+| 030 | [Business Analytics integrada](ADR-030-business-analytics.md) | Executado; aceite formal a confirmar |
 
 ADR-027 reservado, sem decisão registrada.
 
