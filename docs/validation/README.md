@@ -1,3 +1,20 @@
+# Índice de validações
+
+- [Consolidação do projeto](project-consolidation.md)
+- [Evidências históricas](evidence/README.md)
+
+- [bronze-ingestion](bronze-ingestion.md)
+- [databricks-environment](databricks-environment.md)
+- [eda-results-validation](eda-results-validation.md)
+- [exploratory-data-analysis](exploratory-data-analysis.md)
+- [github-actions](github-actions.md)
+- [gold-transformation](gold-transformation.md)
+- [ingestion-manifest](ingestion-manifest.md)
+- [local-environment](local-environment.md)
+- [silver-transformation](silver-transformation.md)
+- [source-profiling](source-profiling.md)
+- [spark-session-factory](spark-session-factory.md)
+
 
 ## Validação do ambiente Databricks
 
@@ -28,3 +45,17 @@
 
 - [Documentação da homologação](databricks-environment.md)
 - [Relatório de execução](evidence/databricks/validation-report.json)
+
+## Business Analytics
+
+- [Procedimento](business-analytics.md)
+- [Validação dos resultados](business-results-validation.md)
+
+## Release
+
+Homologação técnica local confirmada pelo responsável; XML registra 87 testes aprovados, sem falhas, erros ou ignorados (03/12/2026, 60,678 s). CI remoto e associação ao commit final ainda a confirmar.
+
+- [Validação final](final-release-validation.md)
+- [Aceite do contrato](contract-acceptance.md)
+- [Recuperação de evidências](operational-evidence.md)
+- [Dependências](dependency-reproducibility.md)

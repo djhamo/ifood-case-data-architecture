@@ -25,12 +25,22 @@ Consolidação das decisões discutidas no projeto. Status arquitetural não equ
 | 019 | [Evolução controlada de schema](ADR-019-schema-evolution.md) | Aceito como estratégia — implementação/homologação conforme evidências |
 | 020 | [Modelo desnormalizado para consumo](ADR-020-denormalized-model.md) | Aceito como estratégia — implementação/homologação conforme evidências |
 | 021 | [Profiling estrutural da fonte](ADR-021-source-schema-profiling.md) | Aceito como estratégia — implementação/homologação conforme evidências |
-| 022 | [Object Storage compartilhado compatível com S3](ADR-022-shared-object-storage.md) | Proposto — homologação pendente |
-| 023 | [Storage Factory e abstração de armazenamento](ADR-023-storage-factory.md) | Proposto — homologação pendente |
-| 024 | [Padronização de chaves de objetos](ADR-024-object-keys.md) | Proposto — homologação pendente |
-| 025 | [Gerenciamento externo de credenciais](ADR-025-external-credentials.md) | Proposto — homologação pendente |
-| 026 | [Project Bootstrap e empacotamento](ADR-026-project-bootstrap.md) | Proposto — homologação pendente |
+| 022 | [Object Storage compartilhado compatível com S3](ADR-022-shared-object-storage.md) | Implementado; aceite formal a confirmar |
+| 023 | [Storage Factory e abstração de armazenamento](ADR-023-storage-factory.md) | Implementado; aceite formal a confirmar |
+| 024 | [Padronização de chaves de objetos](ADR-024-object-keys.md) | Implementado; aceite formal a confirmar |
+| 025 | [Gerenciamento externo de credenciais](ADR-025-external-credentials.md) | Implementado; aceite formal a confirmar |
+| 026 | [Project Bootstrap e empacotamento](ADR-026-project-bootstrap.md) | Implementado; aceite formal a confirmar |
+
+| 028 | [Normalização de schema](ADR-028-schema-normalization.md) | Implementado; aceite formal a confirmar |
+| 029 | [EDA integrada](ADR-029-exploratory-data-analysis.md) | Executado; aceite formal a confirmar |
+| 030 | [Business Analytics integrada](ADR-030-business-analytics.md) | Executado; aceite formal a confirmar |
+
+ADR-027 reservado, sem decisão registrada.
 
 ## Evolução
 
 ADR-022 altera a localização lógica da Landing prevista nos ADRs 005 e 006, sem migrar automaticamente as tabelas Delta. ADR-026 complementa as factories existentes. ADR-013 permanece sujeito à revisão após ADR-021. Novas decisões devem preservar o histórico e indicar substituições explicitamente.
+
+## Revisão para release
+
+A implementação e as evidências não substituem o aceite formal. Registrar responsável, data e ressalvas no checklist da release. ADR-027 permanece sem decisão registrada.
