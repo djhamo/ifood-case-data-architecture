@@ -2,7 +2,7 @@
 
 ## Status
 
-Proposto — homologação pendente.
+Implementado; execução reportada. Evidências históricas e aceite formal a consolidar.
 
 ## Contexto
 

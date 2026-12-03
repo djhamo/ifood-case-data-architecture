@@ -1,6 +1,6 @@
 # ADR-028 — Normalização controlada do schema
 
-Status: Proposto (homologação pendente).
+Status: Implementado; execução reportada. Evidências históricas e aceite formal a consolidar.
 
 ## Contexto
 O relatório e63255c4269e4ebc8fdc7417fa3dbbc1 registrou equivalência estrutural dos cinco arquivos (16.186.386 registros) e variação Airport_fee/airport_fee e tipos numéricos.
